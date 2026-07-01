@@ -4,7 +4,7 @@ import React, { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { CardStack } from "./CardStack";
+import { PricingSlider } from "./PricingSlider";
 import { Configurator } from "./Configurator";
 import { PricingFooter } from "./PricingFooter";
 
@@ -105,11 +105,11 @@ export function PricingClient() {
         </div>
       </section>
 
-      {/* ─── Card Stack (scroll-pinned) ───────────────────────────────────── */}
-      <CardStack />
+      {/* ─── Pricing Slider ────────────────────────────────────────────────── */}
+      <PricingSlider />
 
       {/* ─── Separator ───────────────────────────────────────────────────── */}
-      <div className="w-full bg-background py-20 px-6 border-t border-border flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto gap-8">
+      <div id="configurator-section" className="w-full bg-background py-20 px-6 border-t border-border flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto gap-8">
         <div>
           <p className="text-[9px] font-mono uppercase tracking-[0.4em] text-muted-foreground mb-3">Next Step</p>
           <h2

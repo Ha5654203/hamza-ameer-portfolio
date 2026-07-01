@@ -441,7 +441,7 @@ export default function Navbar() {
       <div
         ref={menuRef}
         className={cn(
-          "fixed inset-0 h-screen w-screen z-90 overflow-hidden flex flex-col justify-center p-8 md:p-16 pt-24 pb-12 md:pb-16 pointer-events-none transition-all duration-300",
+          "fixed inset-0 h-screen w-screen z-90 overflow-hidden flex flex-col justify-center p-6 sm:p-8 md:p-16 pt-16 sm:pt-24 pb-6 sm:pb-12 md:pb-16 pointer-events-none transition-all duration-300",
           isOpen ? "pointer-events-auto" : ""
         )}
         aria-hidden={!isOpen}
@@ -467,7 +467,7 @@ export default function Navbar() {
         </svg>
 
         {/* Dynamic menu content */}
-        <div className="w-full max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-stretch gap-12 md:gap-8 relative z-10 flex-grow pt-24 pb-8">
+        <div className="w-full max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-stretch gap-6 sm:gap-12 md:gap-8 relative z-10 flex-grow pt-16 sm:pt-24 pb-4 sm:pb-8">
           
           {/* Info column */}
           <div className="flex flex-col gap-5 text-left md:max-w-xs w-full pb-4 self-end">
@@ -504,7 +504,7 @@ export default function Navbar() {
           </div>
 
           {/* Links column */}
-          <div className="flex flex-col items-start md:items-end gap-1 w-full md:w-auto pb-4 self-center">
+          <div className="flex flex-col items-start md:items-end gap-0.5 sm:gap-1 w-full md:w-auto pb-4 self-center">
             {navLinks.map((link, idx) => (
               <Link
                 key={link.name}
@@ -514,7 +514,7 @@ export default function Navbar() {
                 }}
                 onClick={(e) => handleLinkClick(e, link.href)}
                 onMouseEnter={() => handleLinkMouseEnter(idx)}
-                className="relative font-serif italic text-2xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight uppercase font-medium text-foreground hover:opacity-60 transition-opacity duration-200 py-1 block overflow-visible w-max"
+                className="relative font-serif italic text-2xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight uppercase font-medium text-foreground hover:opacity-60 transition-opacity duration-200 py-0.5 sm:py-1 block overflow-visible w-max"
               >
                 {link.name}
               </Link>

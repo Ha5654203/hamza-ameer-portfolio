@@ -1,43 +1,231 @@
 // PricingConfig.tsx — edit here ONLY. Never touch animation/component code to update content.
 
-export const cardStack = [
+export interface PricingCard {
+  id: string;
+  label: string;
+  title: string;
+  image?: string;
+  bg: "black" | "white";
+  tagline: string;
+  startingAt: string;
+  features: string[];
+}
+
+export const pricingCards: PricingCard[] = [
+  {
+    id: "micro-site",
+    label: "MICRO-SITE",
+    title: "STARTER MICRO-SITE",
+    bg: "white",
+    tagline: "Clean, essential, low-budget web presence.",
+    startingAt: "From $150",
+    features: [
+      "Single-page responsive layout",
+      "Fast page loads (static HTML/CSS)",
+      "Essential business or contact details",
+      "Functional contact form",
+      "Self-managed hosting ready"
+    ]
+  },
+  {
+    id: "personal-portfolio",
+    label: "PORTFOLIO",
+    title: "PERSONAL PORTFOLIO",
+    bg: "black",
+    tagline: "Express your unique personal brand.",
+    startingAt: "From $350",
+    features: [
+      "Up to 3 pages / sections",
+      "Framer Motion animations",
+      "Resume download integration",
+      "Basic SEO setup",
+      "Custom domain connection ready"
+    ]
+  },
+  {
+    id: "interactive-portfolio",
+    label: "CREATIVE",
+    title: "INTERACTIVE PORTFOLIO",
+    bg: "white",
+    tagline: "Premium visual interactive showcase.",
+    startingAt: "From $600",
+    features: [
+      "GSAP scroll-triggered timelines",
+      "Elastic hover & text reveals",
+      "Custom tracking cursor logic",
+      "Seamless dark/light theme switch",
+      "Modern client page transitions"
+    ]
+  },
   {
     id: "landing-page",
-    label: "WEBSITE",
+    label: "MARKETING",
     title: "LANDING PAGE",
-    image: "/images/landing-page.jpg",
-    bg: "black" as const,
-    tagline: "Fast. Sharp. Memorable.",
+    bg: "black",
+    tagline: "High converting single-page app.",
     startingAt: "From $300",
+    features: [
+      "1 section-rich converting page",
+      "Strong call-to-action blocks",
+      "Responsive contact/capture forms",
+      "Optimized assets for fast loading",
+      "Newsletter sign-up integration"
+    ]
   },
   {
-    id: "full-stack",
-    label: "FULL STACK",
-    title: "FULL STACK APP",
-    image: "/images/full-stack.jpg",
-    bg: "white" as const,
-    tagline: "End-to-end. Production ready.",
-    startingAt: "From $1,200",
+    id: "premium-landing",
+    label: "MARKETING+",
+    title: "PREMIUM LANDING",
+    bg: "white",
+    tagline: "Aesthetic immersive marketing page.",
+    startingAt: "From $550",
+    features: [
+      "GSAP scroll timeline triggers",
+      "Custom Webpack/Vite loaders",
+      "Premium micro-interactions",
+      "A/B testing readiness structure",
+      "Google Analytics & pixel events"
+    ]
   },
   {
-    id: "chrome-extension",
-    label: "BROWSER TOOL",
-    title: "CHROME EXTENSION",
-    image: "/images/extension.jpg",
-    bg: "black" as const,
-    tagline: "Your browser. Custom logic.",
+    id: "ecommerce-starter",
+    label: "E-SHOP",
+    title: "E-COMMERCE STARTER",
+    bg: "black",
+    tagline: "Sell online with zero friction.",
+    startingAt: "From $850",
+    features: [
+      "Up to 10 standard products",
+      "Stripe payment gateway",
+      "Simple CMS configuration",
+      "Order notifications system",
+      "Secure admin control panel"
+    ]
+  },
+  {
+    id: "premium-ecommerce",
+    label: "ENTERPRISE",
+    title: "PREMIUM E-COMMERCE",
+    bg: "white",
+    tagline: "Full-scale online store experience.",
+    startingAt: "From $1,500",
+    features: [
+      "Unlimited products & catalogs",
+      "Custom cart & checkout flow",
+      "User accounts and login systems",
+      "Advanced filtering & product search",
+      "CRM & email marketing sync"
+    ]
+  },
+  {
+    id: "saas-website",
+    label: "SAAS",
+    title: "SAAS MARKETING",
+    bg: "black",
+    tagline: "Convert visitors into active users.",
+    startingAt: "From $800",
+    features: [
+      "Dynamic interactive pricing table",
+      "Detailed FAQ & resources pages",
+      "Visual feature breakdowns",
+      "Email capture & newsletter setups",
+      "Highly optimized SEO pages"
+    ]
+  },
+  {
+    id: "saas-dashboard",
+    label: "APP MVP",
+    title: "SAAS DASHBOARD MVP",
+    bg: "white",
+    tagline: "Production-ready functional dashboard.",
+    startingAt: "From $1,800",
+    features: [
+      "React/Next.js dashboard structure",
+      "NextAuth/Supabase authentication",
+      "Database schema integration",
+      "Interactive data charts & stats",
+      "Secure external API hooks"
+    ]
+  },
+  {
+    id: "basic-extension",
+    label: "UTILITY",
+    title: "BASIC EXTENSION",
+    bg: "black",
+    tagline: "Inject scripts, automate simple task.",
+    startingAt: "From $450",
+    features: [
+      "Popup graphical interface",
+      "Custom background scripting",
+      "Chrome storage API persistence",
+      "Minor website automations",
+      "Manifest V3 compliant code"
+    ]
+  },
+  {
+    id: "premium-extension",
+    label: "BROWSER SAAS",
+    title: "ADVANCED EXTENSION",
+    bg: "white",
+    tagline: "Robust SaaS inside the web browser.",
     startingAt: "From $900",
+    features: [
+      "Custom sidebar & options pages",
+      "Third-party API integration",
+      "User licensing & payments check",
+      "Real-time state synchronization",
+      "Chrome Web Store publishing"
+    ]
   },
   {
-    id: "cli-npm",
+    id: "cli-tool",
     label: "DEV TOOLING",
     title: "CLI / NPM PACKAGE",
-    image: "/images/cli.jpg",
-    bg: "white" as const,
-    tagline: "Dev tooling. Scalable CLI.",
-    startingAt: "From $700",
+    bg: "black",
+    tagline: "For developers, by developers.",
+    startingAt: "From $400",
+    features: [
+      "Interactive prompt-driven menus",
+      "Auto-update checks & configurations",
+      "Full TypeScript configuration",
+      "NPM registry automated publish",
+      "Clean README & test framework"
+    ]
   },
+  {
+    id: "backend-api",
+    label: "BACKEND",
+    title: "BACKEND API SERVICE",
+    bg: "white",
+    tagline: "Scalable, secure, and fast endpoints.",
+    startingAt: "From $700",
+    features: [
+      "Node.js / Express or Bun microservice",
+      "PostgreSQL / MongoDB database integration",
+      "JWT auth, cors, and rate limiting",
+      "Comprehensive Swagger API docs",
+      "Dockerization and CI/CD setup"
+    ]
+  },
+  {
+    id: "webgl-3d",
+    label: "WEBGL",
+    title: "3D WEBGL EXPERIENCE",
+    bg: "black",
+    tagline: "Mind-blowing 3D interactive site.",
+    startingAt: "From $2,500",
+    features: [
+      "Three.js / React Three Fiber setup",
+      "Custom 3D model loaders & shaders",
+      "Audio-reactive ambient movements",
+      "Interactive physics & cursor mouse effects",
+      "Failsafes & performance optimized"
+    ]
+  }
 ];
+
+export const cardStack = pricingCards; // alias for safety
+
 
 export type ConfigStepType = "single-select" | "multi-select" | "slider" | "toggle";
 
