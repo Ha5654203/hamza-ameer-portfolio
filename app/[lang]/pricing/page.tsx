@@ -50,30 +50,39 @@ export async function generateMetadata({
     title: data.title,
     description: data.description,
     alternates: {
-      canonical: `https://mughal.dev/${lang}/pricing`,
+      canonical: `https://zain-mughal-brown.vercel.app/${lang}/pricing`,
       languages: {
-        "en-US": "https://mughal.dev/en-US/pricing",
-        "en-GB": "https://mughal.dev/en-GB/pricing",
-        tr: "https://mughal.dev/tr/pricing",
-        ja: "https://mughal.dev/ja/pricing",
-        id: "https://mughal.dev/id/pricing",
-        "zh-CN": "https://mughal.dev/zh-CN/pricing",
-        ur: "https://mughal.dev/ur/pricing",
-        en: "https://mughal.dev/en/pricing",
-        "x-default": "https://mughal.dev/en-US/pricing",
+        "en-US": "https://zain-mughal-brown.vercel.app/en-US/pricing",
+        "en-GB": "https://zain-mughal-brown.vercel.app/en-GB/pricing",
+        tr: "https://zain-mughal-brown.vercel.app/tr/pricing",
+        ja: "https://zain-mughal-brown.vercel.app/ja/pricing",
+        id: "https://zain-mughal-brown.vercel.app/id/pricing",
+        "zh-CN": "https://zain-mughal-brown.vercel.app/zh-CN/pricing",
+        ur: "https://zain-mughal-brown.vercel.app/ur/pricing",
+        en: "https://zain-mughal-brown.vercel.app/en/pricing",
+        "x-default": "https://zain-mughal-brown.vercel.app/en-US/pricing",
       },
     },
     openGraph: {
       title: data.title,
       description: data.description,
-      url: `https://mughal.dev/${lang}/pricing`,
+      url: `https://zain-mughal-brown.vercel.app/${lang}/pricing`,
       siteName: "Mughal.dev — Zain Ali Mughal",
       type: "website",
+      images: [
+        {
+          url: `https://zain-mughal-brown.vercel.app/image.png`,
+          width: 1200,
+          height: 630,
+          alt: "Zain Ali Mughal Portfolio Pricing Preview",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: data.title,
       description: data.description,
+      images: [`https://zain-mughal-brown.vercel.app/image.png`],
     },
   };
 }
@@ -94,11 +103,11 @@ export default async function PricingPage({
     "@type": "PriceSpecification",
     name: "Zain Ali Mughal — Web Development Pricing",
     description: "Transparent pricing for web development services including landing pages, full-stack apps, e-commerce, and custom tools.",
-    url: `https://mughal.dev/${lang}/pricing`,
+    url: `https://zain-mughal-brown.vercel.app/${lang}/pricing`,
     seller: {
       "@type": "Person",
       name: "Zain Ali Mughal",
-      url: `https://mughal.dev/${lang}`,
+      url: `https://zain-mughal-brown.vercel.app/${lang}`,
     },
   };
 

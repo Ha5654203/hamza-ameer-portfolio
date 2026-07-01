@@ -8,13 +8,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pricingLanguages: Record<string, string> = {};
   
   locales.forEach((l) => {
-    languages[l] = `https://mughal.dev/${l}`;
-    communityLanguages[l] = `https://mughal.dev/${l}/community`;
-    pricingLanguages[l] = `https://mughal.dev/${l}/pricing`;
+    languages[l] = `https://zain-mughal-brown.vercel.app/${l}`;
+    communityLanguages[l] = `https://zain-mughal-brown.vercel.app/${l}/community`;
+    pricingLanguages[l] = `https://zain-mughal-brown.vercel.app/${l}/pricing`;
   });
 
   const baseUrls = locales.map((locale) => ({
-    url: `https://mughal.dev/${locale}`,
+    url: `https://zain-mughal-brown.vercel.app/${locale}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: locale === 'en-US' || locale === 'en' ? 1.0 : 0.8,
@@ -24,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const communityUrls = locales.map((locale) => ({
-    url: `https://mughal.dev/${locale}/community`,
+    url: `https://zain-mughal-brown.vercel.app/${locale}/community`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: locale === 'en-US' || locale === 'en' ? 0.9 : 0.7,
@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const pricingUrls = locales.map((locale) => ({
-    url: `https://mughal.dev/${locale}/pricing`,
+    url: `https://zain-mughal-brown.vercel.app/${locale}/pricing`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: locale === 'en-US' || locale === 'en' ? 0.95 : 0.75,

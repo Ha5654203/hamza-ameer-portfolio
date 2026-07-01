@@ -74,31 +74,40 @@ export async function generateMetadata({
       google: "WrI6UfG9LEqJ2IEnWhMYjTFau80Wk61wrzo6EkQoM2c",
     },
     alternates: {
-      canonical: `https://mughal.dev/${lang}`,
+      canonical: `https://zain-mughal-brown.vercel.app/${lang}`,
       languages: {
-        "en-US": "https://mughal.dev/en-US",
-        "en-GB": "https://mughal.dev/en-GB",
-        "ja": "https://mughal.dev/ja",
-        "id": "https://mughal.dev/id",
-        "zh-CN": "https://mughal.dev/zh-CN",
-        "ur": "https://mughal.dev/ur",
-        "tr": "https://mughal.dev/tr",
-        "en": "https://mughal.dev/en",
-        "x-default": "https://mughal.dev/en-US"
+        "en-US": "https://zain-mughal-brown.vercel.app/en-US",
+        "en-GB": "https://zain-mughal-brown.vercel.app/en-GB",
+        "ja": "https://zain-mughal-brown.vercel.app/ja",
+        "id": "https://zain-mughal-brown.vercel.app/id",
+        "zh-CN": "https://zain-mughal-brown.vercel.app/zh-CN",
+        "ur": "https://zain-mughal-brown.vercel.app/ur",
+        "tr": "https://zain-mughal-brown.vercel.app/tr",
+        "en": "https://zain-mughal-brown.vercel.app/en",
+        "x-default": "https://zain-mughal-brown.vercel.app/en-US"
       }
     },
     openGraph: {
       title: data.title,
       description: data.description,
-      url: `https://mughal.dev/${lang}`,
+      url: `https://zain-mughal-brown.vercel.app/${lang}`,
       siteName: "Zain Ali Mughal Portfolio",
       locale: data.ogLocale,
       type: "website",
+      images: [
+        {
+          url: `https://zain-mughal-brown.vercel.app/image.png`,
+          width: 1200,
+          height: 630,
+          alt: "Zain Ali Mughal Portfolio Preview",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: data.title,
       description: data.description,
+      images: [`https://zain-mughal-brown.vercel.app/image.png`],
     }
   };
 }
@@ -140,7 +149,7 @@ export default async function LangLayout({
     "@type": "Person",
     "name": "Zain Ali Mughal",
     "jobTitle": "Full-Stack Web Developer",
-    "url": `https://mughal.dev/${lang}`,
+    "url": `https://zain-mughal-brown.vercel.app/${lang}`,
     "sameAs": [
       "https://github.com/usernamezain",
       "https://linkedin.com/in/zainali-mughal",
