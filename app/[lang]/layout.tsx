@@ -70,6 +70,9 @@ export async function generateMetadata({
   return {
     title: data.title,
     description: data.description,
+    verification: {
+      google: "WrI6UfG9LEqJ2IEnWhMYjTFau80Wk61wrzo6EkQoM2c",
+    },
     alternates: {
       canonical: `https://mughal.dev/${lang}`,
       languages: {
