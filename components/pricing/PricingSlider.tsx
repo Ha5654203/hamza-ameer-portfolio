@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, FreeMode, Mousewheel } from "swiper/modules";
+import { Navigation, Mousewheel } from "swiper/modules";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -11,12 +11,11 @@ import { pricingCards, PricingCard } from "./PricingConfig";
 // Swiper styles
 import "swiper/css";
 import "swiper/css/navigation";
-import "swiper/css/free-mode";
 
 export function PricingSlider() {
   const containerRef = useRef<HTMLDivElement>(null);
-  const prevRef = useRef<HTMLButtonElement>(null);
-  const nextRef = useRef<HTMLButtonElement>(null);
+  const [prevEl, setPrevEl] = useState<HTMLButtonElement | null>(null);
+  const [nextEl, setNextEl] = useState<HTMLButtonElement | null>(null);
 
   useGSAP(() => {
     if (!containerRef.current) return;
@@ -71,16 +70,16 @@ export function PricingSlider() {
             <p className="text-[10px] font-mono text-muted-foreground uppercase tracking-widest hidden sm:block mr-2">
               Grab & drag to scroll
             </p>
-            {/* Custom Monochromatic Navigation Buttons */}
+            {/* Custom Navigation Buttons */}
             <button
-              ref={prevRef}
+              ref={setPrevEl}
               className="swiper-prev-btn cursor-pointer flex items-center justify-center w-12 h-12 rounded-full border border-border bg-background hover:bg-foreground hover:text-background transition-colors duration-300 disabled:opacity-40 disabled:cursor-not-allowed"
               aria-label="Previous slide"
             >
               <ArrowLeft className="w-5 h-5" />
             </button>
             <button
-              ref={nextRef}
+              ref={setNextEl}
               className="swiper-next-btn cursor-pointer flex items-center justify-center w-12 h-12 rounded-full border border-border bg-background hover:bg-foreground hover:text-background transition-colors duration-300 disabled:opacity-40 disabled:cursor-not-allowed"
               aria-label="Next slide"
             >
@@ -93,42 +92,26 @@ export function PricingSlider() {
       {/* Swiper Slider Wrapper */}
       <div className="w-full px-6 md:px-12 max-w-7xl mx-auto overflow-visible">
         <Swiper
-          modules={[Navigation, FreeMode, Mousewheel]}
-          spaceBetween={24}
+          modules={[Navigation, Mousewheel]}
+          spaceBetween={16}
           slidesPerView="auto"
           grabCursor={true}
-          freeMode={true}
           mousewheel={{ forceToAxis: true }}
           navigation={{
-            prevEl: prevRef.current,
-            nextEl: nextRef.current,
-          }}
-          onBeforeInit={(swiper) => {
-            // Bind navigation elements after components mount
-            if (swiper.params.navigation && typeof swiper.params.navigation !== "boolean") {
-              swiper.params.navigation.prevEl = prevRef.current;
-              swiper.params.navigation.nextEl = nextRef.current;
-            }
+            prevEl,
+            nextEl,
           }}
           breakpoints={{
-            320: {
-              slidesPerView: 1.1,
-              spaceBetween: 16,
-            },
             640: {
-              slidesPerView: 1.8,
               spaceBetween: 20,
             },
             768: {
-              slidesPerView: 2.3,
               spaceBetween: 24,
             },
             1024: {
-              slidesPerView: 2.8,
               spaceBetween: 24,
             },
             1280: {
-              slidesPerView: 3.3,
               spaceBetween: 28,
             },
           }}
@@ -137,7 +120,7 @@ export function PricingSlider() {
           {pricingCards.map((card: PricingCard, idx: number) => {
             const isBlack = card.bg === "black";
             return (
-              <SwiperSlide key={card.id} className="!h-auto max-w-[350px]">
+              <SwiperSlide key={card.id} className="!h-auto w-[290px] sm:w-[350px]">
                 <div
                   className="flex flex-col justify-between p-8 sm:p-10 h-[520px] transition-all duration-300 hover:-translate-y-2 border relative"
                   style={{
