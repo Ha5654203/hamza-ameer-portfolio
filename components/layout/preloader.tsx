@@ -85,7 +85,7 @@ export function Preloader() {
 
                             <Image
                                 src="/logo.png"
-                                alt="Logo"
+                                alt="Zain Ali Mughal Logo"
                                 width={56}
                                 height={56}
                                 className="object-contain z-10"

@@ -5,7 +5,8 @@
         "stack": "Teknolojiler",
         "projects": "Projeler",
         "roadmap": "Yol Haritası",
-        "contact": "İletişim"
+        "contact": "İletişim",
+        "community": "Topluluk"
     },
     "title": {
         "about": "Hakkımda",
@@ -21,7 +22,10 @@
     "frontendStack": "Frontend",
     "backendStack": "Backend",
     "databaseStack": "Databases & ORMs",
-    "toolsStack": "Tools & Infrastructure",
+    "toolsStack": "Araçlar & Platformlar",
+    "designStack": "Tasarım & UI",
+    "devToolingStack": "Geliştirme Araçları",
+    "aiStack": "AI Destekli Geliştirme",
     "projectsIntro": "*deneyler*, *ürünler* ve *dijital eserlerden* oluşan, **boşlukta** şekillendirilmiş bir koleksiyon.",
     "projectsScrollText": "Keşfetmek için kaydır",
     "projectsEndText": "Son",

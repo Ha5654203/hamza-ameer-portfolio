@@ -1,8 +1,8 @@
 {
     "about": {
-        "intro": "I'm a *Full Stack Developer* focused on building **clean and sustainable systems**.",
-        "description": "I'm someone who loves **learning new things** and constantly tries to put what I learn into practice. I develop *web* and *desktop* applications. I enjoy working with simple, **practical**, and **sustainable** tools.",
-        "full": "Hi, I'm **Kintaro**; my real name is **Mustafa**. I have been actively involved in software development for the past few years, mostly self-taught through my own projects and experiments.\n\nI mainly work on web development, using technologies like *React*, *Next.js*, *Laravel*, *TailwindCSS*, *PostgreSQL*, and *MySQL*. Along with these, I develop desktop applications with *WinForms*, *C#*, and *Rust*, as well as various projects utilizing tools like *FFmpeg* and *yt-dlp*.\n\nWhenever I see a new technology or tool, I usually start experimenting with it; I love learning, which constantly draws me to different areas.\n\nI pay great attention to making my projects as **clean, understandable, and sustainable** as possible. I'm a bit **obsessive** about this; sometimes I make things harder for myself even when I know it's unnecessary.\n\nMy current goal is to specialize in **backend and system design** and make my projects more professional. In addition to this, I want to build my own systems, libraries, and simple, practical tools."
+        "intro": "I'm a *Full-Stack Web Developer* building **production-ready** websites, apps, and developer tools **end-to-end**.",
+        "description": "With **5 years** of hands-on experience, I work across the full stack — from *polished, animation-driven frontends* to robust **Node.js/Express** backends, SQL/NoSQL databases, and serverless functions. Founder of *mughal.dev* and creator of multiple **published npm packages**, CLI tools, and browser extensions.",
+        "full": "Hi, I'm **Zain Ali Mughal** — a Full-Stack Web Developer from Gujrat, Punjab, Pakistan with **5 years** of hands-on experience building production-ready websites, web applications, and developer tools end-to-end.\n\nI'm comfortable across the full stack — from polished, *animation-driven frontends* using *React*, *Next.js*, *GSAP*, and *Three.js*, to robust **Node.js/Express** backends, SQL/NoSQL databases, and serverless functions.\n\nI'm the founder of *mughal.dev*, a growing developer community, and the creator of multiple **published npm packages**, CLI tools, browser extensions, and Electron desktop applications.\n\nSome things I've shipped: **e-git-zain** (an npm CLI tool that automates the full Git/GitHub workflow), **Zest** (a cross-platform Electron.js desktop app for system automation), and **StackRay** (a Chrome extension that detects a website's tech stack, SEO keywords, and accessibility issues).\n\nI care deeply about **clean architecture**, **developer experience**, and building things that are fast, accessible, and maintainable at scale."
     },
     "manifesto": [
         "RADICAL TRANSPARENCY",
@@ -15,46 +15,165 @@
     "projects": [
         {
             "id": "1",
-            "title": "Aether Media",
-            "category": "Media Tool",
-            "year": "2026",
-            "description": "Aether Media is a media processing tool that allows users to batch convert, compress, resize, and rename media files (video, audio, image) quickly, securely, and easily.\n\nBuilt on the performance of Rust and the lightweight nature of Tauri. Using the power of FFmpeg in the background, it offers complex media operations with a modern interface. Your files are never uploaded to a server; all processes take place entirely locally on your own device.",
-            "image": "/projects/20260427093247885.jpg",
-            "repo": "https://github.com/xkintaro/aether-media",
+            "title": "Ultimate Empire",
+            "category": "Course Website",
+            "year": "2025",
+            "description": "Ultimate Empire is a web application that allows users to enroll in a 'How to grow organically on social media' course. The course is designed to help users learn how to grow their social media presence organically and effectively.",
+            "image": "/projects/Project1.PNG",
+            "demo": "https://www.ultimate-empire.online/",
             "stack": [
-                "FFmpeg",
-                "Rust",
-                "Tauri",
                 "React",
-                "TailwindCSS"
+                "GSAP",
+                "Lenis"
             ]
         },
         {
             "id": "2",
-            "title": "Aether JS",
-            "category": "Library",
-            "year": "2026",
-            "description": "Aether JS is a headless, utility-first JavaScript interaction controller designed for modern web development. It enables you to build fully accessible (a11y) UIs—like modals, tabs, and accordions—using only HTML data-aether-* attributes, without writing complex JavaScript. Perfectly suited for TailwindCSS and similar frameworks, it focuses on state management while leaving the styling entirely to you. Features include focus trapping, dynamic DOM observation, URL syncing, and theme management.",
-            "image": "/projects/20260427093247620.jpg",
-            "demo": "https://xkintaro.github.io/aether-js-documentation/en.html",
-            "repo": "https://github.com/xkintaro/aether-js",
+            "title": "Mughal.Dev Portfolio",
+            "category": "Creative Portfolio",
+            "year": "2025",
+            "description": "A creative developer portfolio website showcasing professional skills, visual projects, interactive animations, and direct contact forms.",
+            "image": "/projects/project2.PNG",
+            "demo": "https://mughal-dev-web-portfolio.vercel.app/",
             "stack": [
-                "JavaScript"
+                "React",
+                "GSAP",
+                "Lenis",
+                "Three.js"
             ]
         },
         {
             "id": "3",
-            "title": "File Manager",
-            "category": "Web Application",
-            "year": "2025",
-            "description": "File Manager is a self-hosted file management application with a cyberpunk-inspired interface. It lets you upload, organize, tag, and filter any type of file through a sleek, modern web interface backed by SQLite — no external database required.\n\nAll files are stored locally on your machine — no cloud, no third-party servers. Upload your files, assign tags and keywords, and find them instantly with powerful filtering. The application automatically generates thumbnails for images and videos, giving you a visual overview of your entire archive.",
-            "image": "/projects/20260305210513749.jpg",
-            "repo": "https://github.com/xkintaro/file-manager",
+            "title": "BEAUTY STUDIO by Aqsa",
+            "category": "Beauty Salon Website",
+            "year": "2024",
+            "description": "A modern beauty studio website featuring a fully responsive layout, smooth entry animations, and a clean, high-end professional appearance.",
+            "image": "/projects/project3.PNG",
+            "demo": "https://beauty-studio-pro.vercel.app/",
+            "stack": [
+                "Vue 3",
+                "Anime.js",
+                "Canvas"
+            ]
+        },
+        {
+            "id": "4",
+            "title": "Alex Morgan Portfolio",
+            "category": "Freelancer Portfolio",
+            "year": "2024",
+            "description": "A high-performance digital freelancer portfolio website built for Alex Morgan, displaying advanced design assets, dynamic projects, and contact channels.",
+            "image": "/projects/project4.PNG",
+            "demo": "https://alex-m-orgon-portfolio-reacts-ts-7g.vercel.app/",
             "stack": [
                 "React",
-                "TailwindCSS",
+                "Anime.js",
+                "GSAP",
+                "Lenis",
+                "Three.js",
+                "TypeScript"
+            ]
+        },
+        {
+            "id": "5",
+            "title": "Mughal Dev Bento Portfolio",
+            "category": "Bento Grid Portfolio",
+            "year": "2024",
+            "description": "An interactive, one-page personal portfolio website designed in a modular Bento Grid layout, detailing key skill sets, curated projects, and socials.",
+            "image": "/projects/Project5.PNG",
+            "demo": "https://ui-ux-portfolio-rho.vercel.app/",
+            "stack": [
+                "React",
+                "Anime.js",
+                "GSAP",
+                "Lenis"
+            ]
+        },
+        {
+            "id": "6",
+            "title": "Chuzi Wisher",
+            "category": "Generator Tool",
+            "year": "2024",
+            "description": "An elegant, interactive birthday card generator tool designed to easily craft and share unique digital birthday greetings with loved ones.",
+            "image": "/projects/project6.PNG",
+            "demo": "https://chuzi-wisher.vercel.app/",
+            "stack": [
+                "JavaScript",
+                "GSAP",
+                "Lenis"
+            ]
+        },
+        {
+            "id": "7",
+            "title": "Bukhari Designers",
+            "category": "Agency Website",
+            "year": "2025",
+            "description": "Official agency website for Bukhari Designers, a high-quality graphic & UI/UX design studio serving clients globally.",
+            "image": "/projects/project7.PNG",
+            "demo": "https://www.bukharidesigns.com/",
+            "stack": [
+                "JavaScript",
+                "GSAP",
+                "Lenis",
+                "React TS"
+            ]
+        },
+        {
+            "id": "8",
+            "title": "StackRay",
+            "category": "Chrome Extension",
+            "year": "2026",
+            "description": "StackRay is a client-side site profiler extension that lives entirely in your browser side panel. It triggers instantly via Ctrl+Shift+Y to display key specs in a retro feed: design details (CSS typography/radius/colors), performance waterfalls (DNS, TCP, TTFB, DOM timings), and a unified command-line console feed for site health errors, powered privately by a local AI summarizer.",
+            "image": "/projects/stackray.png",
+            "repo": "https://github.com/usernamezain/Stack-Ray",
+            "stack": [
+                "TypeScript",
+                "Chrome Extension",
+                "AI",
+                "TailwindCSS"
+            ]
+        },
+        {
+            "id": "9",
+            "title": "Nancy Bot",
+            "category": "WhatsApp Platform",
+            "year": "2026",
+            "description": "Nancy Bot is a high-performance, multi-tenant WhatsApp bot orchestrator. It features self-healing process recovery via PM2, an extensible modular plugin architecture for media transcoding and local searches, and built-in interactive Chat-Ops commands.",
+            "image": "/projects/nancy-bot.png",
+            "stack": [
                 "Node.js",
-                "SQLite"
+                "Sequelize",
+                "SQLite",
+                "Docker",
+                "PM2"
+            ]
+        },
+        {
+            "id": "10",
+            "title": "Zest",
+            "category": "Desktop Application",
+            "year": "2026",
+            "description": "Zest turns your keyboard into a direct command interface for your entire machine. Assign any 2-key combo to launch apps, run complex shell scripts, or auto-type snippets with 100% local operation and zero telemetry.",
+            "image": "/projects/zest.png",
+            "demo": "https://zest-soon.vercel.app/",
+            "stack": [
+                "Electron",
+                "JavaScript",
+                "Node.js",
+                "CSS"
+            ]
+        },
+        {
+            "id": "11",
+            "title": "Ayesha Portfolio",
+            "category": "WordPress Developer Portfolio",
+            "year": "2025",
+            "description": "A portfolio website for a WordPress developer named Ayesha, built with Lovable AI, showcasing her design projects, custom theme structures, and professional achievements.",
+            "image": "/projects/ayesha-portfolio.png",
+            "demo": "https://ayeshoo-chuzi.vercel.app/",
+            "stack": [
+                "Lovable",
+                "React",
+                "TailwindCSS"
             ]
         }
     ],
@@ -62,7 +181,7 @@
         {
             "id": "01",
             "year": "2022",
-            "description": "I first got introduced to software development in high school. I learned the fundamentals and logic of programming using C# in an object-oriented programming class.",
+            "description": "I was introduced to software development in high school through an *object-oriented programming* class using C#. This built my foundation in programming logic and problem-solving principles.",
             "stack": [
                 "C#"
             ]
@@ -70,7 +189,7 @@
         {
             "id": "02",
             "year": "2023",
-            "description": "I started developing static and dynamic websites by learning HTML, CSS, and ASP.NET. During this period, I also learned how to use databases in my projects.",
+            "description": "I completed a **web development internship** where I built static and dynamic websites using *HTML*, *CSS*, *ASP.NET*, and *MySQL*. I strengthened my UI development and database integration skills across real production projects.",
             "stack": [
                 "HTML",
                 "CSS",
@@ -80,34 +199,27 @@
         },
         {
             "id": "03",
-            "year": "2024",
-            "description": "It was my last year of high school. I significantly improved my UI development skills with CSS and continued working with ASP.NET at my internship.",
-            "stack": [
-                "HTML",
-                "CSS",
-                "ASP.NET",
-                "MySQL"
-            ]
-        },
-        {
-            "id": "04",
             "year": "2025",
-            "description": "After high school, I turned to modern technologies like React, Node.js, Tailwind CSS, and MongoDB. During this period, I developed many websites and applications. Additionally, I started writing various tools in Python for my personal use.",
+            "description": "I transitioned into **modern full-stack development**, building websites and applications for freelance clients using *React*, *Node.js*, *Tailwind CSS*, and *MongoDB*. I delivered animation-driven, responsive interfaces with **GSAP** and **Three.js**, focused on performance and clean UI/UX.",
             "stack": [
                 "React",
                 "Node.js",
                 "TailwindCSS",
-                "MongoDB"
+                "MongoDB",
+                "GSAP",
+                "Three.js"
             ]
         },
         {
-            "id": "05",
+            "id": "04",
             "year": "2026",
-            "description": "I started working as an intern at PostAjans, where I focused mainly on Laravel. In addition, I develop web projects using Next.js in my free time and build various personal projects utilizing technologies like Tauri and FFmpeg.",
+            "description": "Working as an **independent developer**, I mastered **AI-assisted development** (leveraging *Antigravity IDE*, *Cursor*, *Trae AI*, *Kiro AI*, *Lovable*, *ChatGPT*, *Claude*, and *Gemini*). I gained deep expertise in **prompt engineering** and how to craft highly contextual prompts to build complex tools like *e-git-zain* (npm CLI), *Zest* (Electron), *StackRay* (Chrome extension), and full-stack web applications with *Next.js* and *Express.js*.",
             "stack": [
-                "Laravel",
                 "Next.js",
-                "PostgreSQL"
+                "Electron.js",
+                "AI Assisted",
+                "Prompt Engineering",
+                "Express.js"
             ]
         }
     ]

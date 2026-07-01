@@ -11,11 +11,23 @@ import {
     DropdownMenuItem,
     DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { useTransition } from "@/providers/transition-provider";
 import { cn } from "@/lib/utils";
+
+const LANGUAGES = [
+    { code: "en-US", name: "English (US)" },
+    { code: "en-GB", name: "English (UK)" },
+    { code: "tr", name: "Türkçe" },
+    { code: "ja", name: "日本語" },
+    { code: "id", name: "Indonesia" },
+    { code: "zh-CN", name: "简体中文" },
+    { code: "ur", name: "اردو" }
+];
 
 export default function LanguageSwitcher() {
     const { language } = useLanguage();
     const pathname = usePathname();
+    const { navigate } = useTransition();
 
     const getLocalizedPath = (targetLang: string) => {
         return pathname.replace(`/${language}`, `/${targetLang}`);
@@ -35,22 +47,22 @@ export default function LanguageSwitcher() {
                 </button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="z-120 bg-background/95 backdrop-blur-xl border-border/50 shadow-2xl rounded-2xl min-w-[140px] p-2">
-                <DropdownMenuItem asChild className="rounded-xl cursor-pointer my-0.5 focus:bg-secondary">
-                    <Link href={getLocalizedPath("en")}>
-                        <span className={cn("mr-2 flex h-3.5 w-3.5 items-center justify-center")}>
-                            {language === "en" && <Check className="h-3.5 w-3.5" />}
-                        </span>
-                        <span className="text-xs tracking-widest uppercase">English</span>
-                    </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild className="rounded-xl cursor-pointer my-0.5 focus:bg-secondary">
-                    <Link href={getLocalizedPath("tr")}>
-                        <span className={cn("mr-2 flex h-3.5 w-3.5 items-center justify-center")}>
-                            {language === "tr" && <Check className="h-3.5 w-3.5" />}
-                        </span>
-                        <span className="text-xs tracking-widest uppercase">Türkçe</span>
-                    </Link>
-                </DropdownMenuItem>
+                {LANGUAGES.map((lang) => (
+                    <DropdownMenuItem key={lang.code} asChild className="rounded-xl cursor-pointer my-0.5 focus:bg-secondary">
+                        <Link 
+                            href={getLocalizedPath(lang.code)}
+                            onClick={(e) => {
+                                e.preventDefault();
+                                navigate(getLocalizedPath(lang.code));
+                            }}
+                        >
+                            <span className={cn("mr-2 flex h-3.5 w-3.5 items-center justify-center")}>
+                                {language === lang.code && <Check className="h-3.5 w-3.5" />}
+                            </span>
+                            <span className="text-xs tracking-widest uppercase">{lang.name}</span>
+                        </Link>
+                    </DropdownMenuItem>
+                ))}
             </DropdownMenuContent>
         </DropdownMenu>
     );

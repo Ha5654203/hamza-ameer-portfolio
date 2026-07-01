@@ -1,0 +1,48 @@
+{
+    "nav": {
+        "home": "Beranda",
+        "about": "Tentang",
+        "stack": "Teknologi",
+        "projects": "Proyek",
+        "roadmap": "Perjalanan",
+        "contact": "Kontak",
+        "community": "Komunitas"
+    },
+    "title": {
+        "about": "Tentang",
+        "stack": "Teknologi",
+        "projects": "Proyek",
+        "roadmap": "Perjalanan",
+        "contact": "Kontak"
+    },
+    "scrollDown": "Gulir",
+    "contactMe": "Hubungi Saya",
+    "exploreProjects": "Jelajahi Proyek",
+    "readFullVersion": "Baca Selengkapnya",
+    "frontendStack": "Teknologi Frontend",
+    "backendStack": "Teknologi Backend",
+    "databaseStack": "Database & ORM",
+    "toolsStack": "Alat & Platform",
+    "designStack": "Desain & UI",
+    "devToolingStack": "Alat Pengembangan",
+    "aiStack": "Pengembangan Berbasis AI",
+    "projectsIntro": "Kumpulan *eksperimen*, *produk*, dan *karya digital* yang ditempa di dalam **kekosongan**。",
+    "projectsScrollText": "Gulir untuk menjelajahi",
+    "projectsEndText": "Selesai",
+    "roadmapDescription": "Perjalanan karir tempat saya membagikan pengalaman dan teknologi yang telah dipelajari selama ini.",
+    "contactIntroText": "Baik kita memulai dari awal untuk mewujudkan ide Anda atau meningkatkan sistem yang sudah ada.",
+    "sendEmail": "Kirim Email",
+    "directLine": "Panggilan Langsung",
+    "allRightsReserved": "Hak cipta dilindungi.",
+    "contactModalDescription": "Kirim pesan kepada saya dan saya akan segera membalasnya.",
+    "projectDetails": "Rincian tentang",
+    "aboutProject": "Tentang Proyek",
+    "technologies": "Teknologi",
+    "liveDemo": "Demo Langsung",
+    "sourceCode": "Kode Sumber",
+    "notFound": {
+        "title": "Halaman Tidak Ditemukan",
+        "description": "Halaman yang Anda cari mungkin telah dihapus, diubah namanya, atau tidak tersedia untuk sementara.",
+        "goHome": "Kembali ke Beranda"
+    }
+}

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { User } from "lucide-react";
+import Image from "next/image";
 
 export function HangingProfile() {
   const boxRef = useRef<HTMLDivElement>(null);
@@ -166,15 +167,21 @@ export function HangingProfile() {
           touchAction: "none"
         }}
       >
-        <div className="w-20 h-20 rounded-full overflow-hidden border border-foreground/20 mb-3 bg-foreground/5 flex items-center justify-center pointer-events-none group-hover:border-foreground/40 transition-colors duration-300">
-          <User className="w-10 h-10 text-foreground/40 group-hover:text-foreground/70 transition-colors duration-300" />
+        <div className="w-20 h-20 rounded-full overflow-hidden border border-foreground/20 mb-3 bg-foreground flex items-center justify-center pointer-events-none group-hover:border-foreground/40 transition-colors duration-300">
+          <Image
+            src="/logo.png"
+            alt="Zain Ali Mughal Logo"
+            width={80}
+            height={80}
+            className="object-cover w-full h-full"
+          />
         </div>
         <div className="flex flex-col items-center gap-1 pointer-events-none">
           <span className="text-xs font-bold tracking-[0.2em] text-foreground/80">
-            KINTARO
+            ZAIN ALI
           </span>
           <span className="text-[10px] uppercase tracking-wider text-muted-foreground">
-            Developer
+            DEVELOPER
           </span>
         </div>
 

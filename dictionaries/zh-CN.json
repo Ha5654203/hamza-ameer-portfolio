@@ -1,0 +1,48 @@
+{
+    "nav": {
+        "home": "首页",
+        "about": "关于我",
+        "stack": "技术栈",
+        "projects": "项目",
+        "roadmap": "路线图",
+        "contact": "联系我",
+        "community": "社区"
+    },
+    "title": {
+        "about": "关于我",
+        "stack": "技术栈",
+        "projects": "项目",
+        "roadmap": "路线图",
+        "contact": "联系我"
+    },
+    "scrollDown": "向下滚动",
+    "contactMe": "联系我",
+    "exploreProjects": "探索项目",
+    "readFullVersion": "阅读完整版",
+    "frontendStack": "前端技术",
+    "backendStack": "后端技术",
+    "databaseStack": "数据库与 ORM",
+    "toolsStack": "工具与平台",
+    "designStack": "设计与 UI",
+    "devToolingStack": "开发工具",
+    "aiStack": "AI 辅助开发",
+    "projectsIntro": "在**虚无**中锻造的*实验性项目*、*产品*和*数字化成果*的集合。",
+    "projectsScrollText": "滚动以探索",
+    "projectsEndText": "结束",
+    "roadmapDescription": "在此路线图中，我分享了在软件开发旅程中积累的的经验以及所学习的技术。",
+    "contactIntroText": "无论是从零开始将项目付诸实现，还是进一步扩展现有系统，我都乐意为您效劳。",
+    "sendEmail": "发送电子邮件",
+    "directLine": "直连通道",
+    "allRightsReserved": "保留所有权利。",
+    "contactModalDescription": "向我发送消息，我会尽快给您答复。",
+    "projectDetails": "项目详情",
+    "aboutProject": "关于项目",
+    "technologies": "使用技术",
+    "liveDemo": "在线演示",
+    "sourceCode": "源代码",
+    "notFound": {
+        "title": "页面未找到",
+        "description": "您寻找的页面可能已被移除、重命名或暂时不可用。",
+        "goHome": "返回首页"
+    }
+}

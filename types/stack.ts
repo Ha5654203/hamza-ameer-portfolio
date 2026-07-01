@@ -9,4 +9,7 @@ export type StackCategories = {
     backend: StackItem[];
     database: StackItem[];
     tools: StackItem[];
+    design?: StackItem[];
+    devTooling?: StackItem[];
+    ai?: StackItem[];
 };

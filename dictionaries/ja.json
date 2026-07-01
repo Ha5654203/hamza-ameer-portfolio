@@ -1,0 +1,48 @@
+{
+    "nav": {
+        "home": "ホーム",
+        "about": "私について",
+        "stack": "技術スタック",
+        "projects": "プロジェクト",
+        "roadmap": "ロードマップ",
+        "contact": "お問い合わせ",
+        "community": "コミュニティ"
+    },
+    "title": {
+        "about": "私について",
+        "stack": "技術スタック",
+        "projects": "プロジェクト",
+        "roadmap": "ロードマップ",
+        "contact": "お問い合わせ"
+    },
+    "scrollDown": "スクロール",
+    "contactMe": "連絡する",
+    "exploreProjects": "プロジェクトを見る",
+    "readFullVersion": "フルバージョンを読む",
+    "frontendStack": "フロントエンド技術",
+    "backendStack": "バックエンド技術",
+    "databaseStack": "データベース & ORM",
+    "toolsStack": "ツール & プラットフォーム",
+    "designStack": "デザイン & UI",
+    "devToolingStack": "開発ツール",
+    "aiStack": "AI支援開発",
+    "projectsIntro": "ボイド（虚無）の中で鍛えられた、*実験的な試み*、*製品*、および*デジタル成果物*のコレクション。",
+    "projectsScrollText": "スクロールして探索",
+    "projectsEndText": "終了",
+    "roadmapDescription": "これまでの開発プロセスで得た経験や、習得した技術をロードマップ形式で共有します。",
+    "contactIntroText": "プロジェクトをゼロから立ち上げる場合でも、既存システムをさらに発展させる場合でも、お手伝いいたします。",
+    "sendEmail": "メールを送る",
+    "directLine": "直通回線",
+    "allRightsReserved": "All rights reserved.",
+    "contactModalDescription": "メッセージをお送りいただければ、できるだけ早く返信いたします。",
+    "projectDetails": "詳細情報",
+    "aboutProject": "プロジェクトについて",
+    "technologies": "使用技術",
+    "liveDemo": "ライブデモ",
+    "sourceCode": "ソースコード",
+    "notFound": {
+        "title": "ページが見つかりません",
+        "description": "お探しのページは削除されたか、名前が変更されたか、一時的に利用できない可能性があります。",
+        "goHome": "ホームに戻る"
+    }
+}

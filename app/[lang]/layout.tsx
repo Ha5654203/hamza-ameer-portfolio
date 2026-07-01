@@ -11,16 +11,106 @@ import { isValidLocale } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 import { getDictionary, getContents, getSharedData } from "@/lib/loaders";
 
+import { TransitionProvider } from "@/providers/transition-provider";
+
 const syne = Syne({ subsets: ["latin"], variable: "--font-syne" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
-export const metadata: Metadata = {
-  title: "Kintarowwwards",
-  description: "Creative Developer Portfolio",
+const META_DATA: Record<string, { title: string; description: string; ogLocale: string }> = {
+  en: {
+    title: "Zain Ali Mughal — Experienced Full-Stack Web Developer",
+    description: "Full-Stack Web Developer with 5 years of experience building production-ready websites, web applications, and developer tools. Founder of mughal.dev.",
+    ogLocale: "en_US"
+  },
+  "en-US": {
+    title: "Zain Ali Mughal — Experienced Full-Stack Web Developer",
+    description: "Full-Stack Web Developer with 5 years of experience building production-ready websites, web applications, and developer tools. Founder of mughal.dev.",
+    ogLocale: "en_US"
+  },
+  "en-GB": {
+    title: "Zain Ali Mughal — Experienced Full-Stack Web Developer",
+    description: "Full-Stack Web Developer with 5 years of experience building production-ready websites, web applications, and developer tools. Founder of mughal.dev.",
+    ogLocale: "en_GB"
+  },
+  tr: {
+    title: "Zain Ali Mughal — Deneyimli Full-Stack Web Geliştirici",
+    description: "Üretim kullanıma hazır web siteleri, uygulamalar ve geliştirici araçları inşa eden 5 yıllık deneyime sahip Full-Stack Web Geliştirici. mughal.dev'in kurucusu.",
+    ogLocale: "tr_TR"
+  },
+  ja: {
+    title: "Zain Ali Mughal — 実務5年目の経験豊富なフルスタックWeb開発者",
+    description: "本番環境に対応したWebサイト、アプリケーション、開発者ツールを構築する5年間の実務経験を持つフルスタックWeb開発者。mughal.devの創設者兼リードエンジニア。",
+    ogLocale: "ja_JP"
+  },
+  id: {
+    title: "Zain Ali Mughal — Developer Web Full-Stack Berpengalaman",
+    description: "Full-Stack Web Developer dengan 5 tahun pengalaman membangun situs web, aplikasi web, dan alat pengembang siap produksi. Pendiri mughal.dev.",
+    ogLocale: "id_ID"
+  },
+  "zh-CN": {
+    title: "Zain Ali Mughal — 资深全栈 Web 软件开发工程师",
+    description: "拥有5年端到端构建生产就绪网站、Web应用程序和开发者工具实操经验的高性能全栈Web软件开发工程师，mughal.dev社区创始人。",
+    ogLocale: "zh_CN"
+  },
+  ur: {
+    title: "زین علی مغل — تجربہ کار فل اسٹیک ویب سافٹ ویئر ڈیولپر",
+    description: "پروڈکشن کے لیے تیار ویب سائٹس، ویب ایپلی کیشنز، اور ڈیولپر ٹولز بنانے کا 5 سالہ عملی تجربہ رکھنے والے فل اسٹیک ویب سافٹ ویئر ڈیولپر اور mughal.dev کے بانی۔",
+    ogLocale: "ur_PK"
+  }
 };
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  const data = META_DATA[lang] || META_DATA.en;
+
+  return {
+    title: data.title,
+    description: data.description,
+    alternates: {
+      canonical: `https://mughal.dev/${lang}`,
+      languages: {
+        "en-US": "https://mughal.dev/en-US",
+        "en-GB": "https://mughal.dev/en-GB",
+        "ja": "https://mughal.dev/ja",
+        "id": "https://mughal.dev/id",
+        "zh-CN": "https://mughal.dev/zh-CN",
+        "ur": "https://mughal.dev/ur",
+        "tr": "https://mughal.dev/tr",
+        "en": "https://mughal.dev/en",
+        "x-default": "https://mughal.dev/en-US"
+      }
+    },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: `https://mughal.dev/${lang}`,
+      siteName: "Zain Ali Mughal Portfolio",
+      locale: data.ogLocale,
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: data.title,
+      description: data.description,
+    }
+  };
+}
+
 export function generateStaticParams() {
-  return [{ lang: 'en' }, { lang: 'tr' }];
+  return [
+    { lang: 'en' },
+    { lang: 'tr' },
+    { lang: 'en-US' },
+    { lang: 'en-GB' },
+    { lang: 'ja' },
+    { lang: 'id' },
+    { lang: 'zh-CN' },
+    { lang: 'ur' }
+  ];
 }
 
 export default async function LangLayout({
@@ -42,21 +132,59 @@ export default async function LangLayout({
     getSharedData(),
   ]);
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zain Ali Mughal",
+    "jobTitle": "Full-Stack Web Developer",
+    "url": `https://mughal.dev/${lang}`,
+    "sameAs": [
+      "https://github.com/usernamezain",
+      "https://linkedin.com/in/zainali-mughal",
+      "https://www.skool.com/@zain-ali-2909"
+    ],
+    "knowsAbout": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "TailwindCSS",
+      "GSAP",
+      "Three.js",
+      "Electron",
+      "Chrome Extensions",
+      "Prompt Engineering"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gujrat",
+      "addressRegion": "Punjab",
+      "addressCountry": "Pakistan"
+    }
+  };
+
   return (
     <html lang={lang} suppressHydrationWarning>
-      <body className={`${inter.variable} ${syne.variable} font-sans bg-background text-foreground antialiased`}>
+      <body suppressHydrationWarning className={`${inter.variable} ${syne.variable} font-sans bg-background text-foreground antialiased`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
         <LanguageProvider lang={lang} dictionary={dictionary} contents={contents} shared={shared}>
           <ThemeProvider
             attribute="class"
             defaultTheme="dark"
             enableSystem={false}
           >
-            <CustomCursor />
-            <Preloader />
-            <SmoothScroll>
-              <Navbar />
-              {children}
-            </SmoothScroll>
+            <TransitionProvider>
+              <CustomCursor />
+              <Preloader />
+              <SmoothScroll>
+                <Navbar />
+                {children}
+              </SmoothScroll>
+            </TransitionProvider>
           </ThemeProvider>
         </LanguageProvider>
       </body>

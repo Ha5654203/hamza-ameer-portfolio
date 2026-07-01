@@ -1,0 +1,226 @@
+{
+    "about": {
+        "intro": "我是一名*全栈 Web 开发人员*，致力于端到端构建**生产就绪**的网站、Web 应用程序和开发者工具。",
+        "description": "拥有 **5 年** 的实操经验，我能够胜任全栈的各个层面 — 从*精美的动画驱动前端*，到稳健的 **Node.js/Express** 后端、SQL/NoSQL 数据库和无服务器（Serverless）函数。我是 *mughal.dev* 开发者社区的创始人，也是多个**已发布的 npm 包**、CLI 工具和浏览器扩展的作者。",
+        "full": "您好，我是 **Zain Ali Mughal** — 一名来自巴基斯坦旁遮普省古杰拉特的全栈 Web 开发人员，拥有 **5 年** 端到端构建生产就绪网站、Web 应用程序和开发人员工具的实操经验。\n\n我对全栈开发的各个环节都运用自如 — 从使用 *React*、*Next.js*、*GSAP* 和 *Three.js* 打造的精美*动画驱动前端*，到稳健的 **Node.js/Express** 后端、SQL/NoSQL 数据库和无服务器函数。\n\n我是 *mughal.dev*（一个不断成长的开发者社区）的创始人，也是多个**已发布的 npm 软件包**、命令行（CLI）工具、浏览器扩展和 Electron 桌面应用程序的创作者。\n\n我推出的一些主要作品包括：**e-git-zain**（一款可自动执行完整 Git/GitHub 工作流程 of e-git 的 npm CLI 工具）、**Zest**（一款用于系统自动化和快捷键管理的跨平台 Electron.js 桌面应用程序）以及 **StackRay**（一款可在浏览器侧边栏中检测网站技术栈、SEO 关键词和可访问性问题的 Chrome 扩展程序）。\n\n我极其关注**清晰的架构**、**开发者体验（DX）**，并致力于构建在规模化下依然快速、可访问且易于维护的系统。"
+    },
+    "manifesto": [
+        "RADICAL TRANSPAREIVITY",
+        "INTENTIONAL MINIMALISM",
+        "ARCHITECTURAL INTEGRITY",
+        "FIRST PRINCIPLES THINKING",
+        "PERFORMANCE WITHOUT COMPROMISE",
+        "SCALABLE VISION"
+    ],
+    "projects": [
+        {
+            "id": "1",
+            "title": "Ultimate Empire",
+            "category": "课程网站",
+            "year": "2025",
+            "description": "Ultimate Empire 是一款 Web 应用程序，允许用户报名参加“如何在社交媒体上进行有机增长”课程。该课程旨在帮助用户学习如何有机且有效地扩展其社交媒体影响力。",
+            "image": "/projects/Project1.PNG",
+            "demo": "https://www.ultimate-empire.online/",
+            "stack": [
+                "React",
+                "GSAP",
+                "Lenis"
+            ]
+        },
+        {
+            "id": "2",
+            "title": "Mughal.Dev Portfolio",
+            "category": "创意画册",
+            "year": "2025",
+            "description": "一款为 Web 开发者量身打造的创意画册网站，用于展示其专业技能、视觉项目、交互式动画以及直接的联系表单。",
+            "image": "/projects/project2.PNG",
+            "demo": "https://mughal-dev-web-portfolio.vercel.app/",
+            "stack": [
+                "React",
+                "GSAP",
+                "Lenis",
+                "Three.js"
+            ]
+        },
+        {
+            "id": "3",
+            "title": "BEAUTY STUDIO by Aqsa",
+            "category": "美发沙龙网站",
+            "year": "2024",
+            "description": "一款现代美发沙龙网站，具有完全响应式的布局设计、平滑的入场动画展示，以及整洁高档的专业外观呈现。",
+            "image": "/projects/project3.PNG",
+            "demo": "https://beauty-studio-pro.vercel.app/",
+            "stack": [
+                "Vue 3",
+                "Anime.js",
+                "Canvas"
+            ]
+        },
+        {
+            "id": "4",
+            "title": "Alex Morgan Portfolio",
+            "category": "自由职业者画册",
+            "year": "2024",
+            "description": "为 Alex Morgan 构建的高性能数字化自由职业者画册网站，展示了先进的设计资产、动态项目案例和联系渠道。",
+            "image": "/projects/project4.PNG",
+            "demo": "https://alex-m-orgon-portfolio-reacts-ts-7g.vercel.app/",
+            "stack": [
+                "React",
+                "Anime.js",
+                "GSAP",
+                "Lenis",
+                "Three.js",
+                "TypeScript"
+            ]
+        },
+        {
+            "id": "5",
+            "title": "Mughal Dev Bento Portfolio",
+            "category": "Bento 网格画册",
+            "year": "2024",
+            "description": "采用模块化 Bento Grid（便当网格）布局设计的交互式单页个人画册网站，详细列出了核心技能组合、精选项目和社交链接。",
+            "image": "/projects/Project5.PNG",
+            "demo": "https://ui-ux-portfolio-rho.vercel.app/",
+            "stack": [
+                "React",
+                "Anime.js",
+                "GSAP",
+                "Lenis"
+            ]
+        },
+        {
+            "id": "6",
+            "title": "Chuzi Wisher",
+            "category": "贺卡生成工具",
+            "year": "2024",
+            "description": "一款优雅且交互式的数字生日贺卡生成工具，旨在帮助用户轻松地为亲人制作并分享独特的生日祝福。",
+            "image": "/projects/project6.PNG",
+            "demo": "https://chuzi-wisher.vercel.app/",
+            "stack": [
+                "JavaScript",
+                "GSAP",
+                "Lenis"
+            ]
+        },
+        {
+            "id": "7",
+            "title": "Bukhari Designers",
+            "category": "设计工作室网站",
+            "year": "2025",
+            "description": "Bukhari Designers 的官方网站，这是一家面向全球客户的高品质平面与 UI/UX 设计工作室。",
+            "image": "/projects/project7.PNG",
+            "demo": "https://www.bukharidesigns.com/",
+            "stack": [
+                "JavaScript",
+                "GSAP",
+                "Lenis",
+                "React TS"
+            ]
+        },
+        {
+            "id": "8",
+            "title": "StackRay",
+            "category": "Chrome 浏览器插件",
+            "year": "2026",
+            "description": "StackRay 是一款完全在浏览器侧边栏中运行的客户端网站性能剖析插件。可通过 Ctrl+Shift+Y 快捷键瞬间调出，在一个复古信息流中显示关键指标。",
+            "image": "/projects/stackray.png",
+            "repo": "https://github.com/usernamezain/Stack-Ray",
+            "stack": [
+                "TypeScript",
+                "Chrome Extension",
+                "AI",
+                "TailwindCSS"
+            ]
+        },
+        {
+            "id": "9",
+            "title": "Nancy Bot",
+            "category": "WhatsApp 平台应用",
+            "year": "2026",
+            "description": "基于 Node.js 和 Baileys 构建的高性能、多租户 WhatsApp 机器人管理后台。具备 PM2 自愈进程管理、可扩展的媒体格式转换和 Chat-Ops 调试命令。",
+            "image": "/projects/nancy-bot.png",
+            "stack": [
+                "Node.js",
+                "Sequelize",
+                "SQLite",
+                "Docker",
+                "PM2"
+            ]
+        },
+        {
+            "id": "10",
+            "title": "Zest",
+            "category": "桌面客户端",
+            "year": "2026",
+            "description": "Zest 可将您的键盘转化为控制整台电脑的直接命令行终端。用户可设置任意双键组合，以 100% 本地化且无任何隐私泄露风险的方式启动应用或执行 Shell 脚本。",
+            "image": "/projects/zest.png",
+            "demo": "https://zest-soon.vercel.app/",
+            "stack": [
+                "Electron",
+                "JavaScript",
+                "Node.js",
+                "CSS"
+            ]
+        },
+        {
+            "id": "11",
+            "title": "Ayesha Portfolio",
+            "category": "WordPress 开发者画册",
+            "year": "2025",
+            "description": "为名为 Ayesha 的 WordPress 开发者量身定制的个人画册网站，使用 Lovable AI 构建，全方位展示其设计作品、定制主题和职业履历。",
+            "image": "/projects/ayesha-portfolio.png",
+            "demo": "https://ayeshoo-chuzi.vercel.app/",
+            "stack": [
+                "Lovable",
+                "React",
+                "TailwindCSS"
+            ]
+        }
+    ],
+    "roadmap": [
+        {
+            "id": "01",
+            "year": "2022",
+            "description": "我在高中通过使用 C# 的面向对象编程课程首次接触软件开发。这为我的编程逻辑和解决问题的能力奠定了最初的基础。",
+            "stack": [
+                "C#"
+            ]
+        },
+        {
+            "id": "02",
+            "year": "2023",
+            "description": "我完成了一次 Web 开发实习，期间使用 HTML、CSS、ASP.NET 和 MySQL 编写静态和动态网站。在实际的商业项目中强化了我的界面设计与数据库联调开发技能。",
+            "stack": [
+                "HTML",
+                "CSS",
+                "ASP.NET",
+                "MySQL"
+            ]
+        },
+        {
+            "id": "03",
+            "year": "2025",
+            "description": "我转型进入现代全栈开发，使用 React、Node.js、Tailwind CSS 和 MongoDB 为自由职业客户构建网站和应用程序。我使用 GSAP 和 Three.js 交付了动画驱动的响应式界面，并专注于产品性能与极致的 UI/UX。",
+            "stack": [
+                "React",
+                "Node.js",
+                "TailwindCSS",
+                "MongoDB",
+                "GSAP",
+                "Three.js"
+            ]
+        },
+        {
+            "id": "04",
+            "year": "2026",
+            "description": "作为一名独立开发者，我熟练掌握了 AI 辅助开发模式（深度使用 Antigravity IDE、Cursor、Trae AI、Kiro AI、Lovable、ChatGPT、Claude 和 Gemini）。我在提示词工程（Prompt Engineering）以及如何构建高度上下文相关的提示词方面积累了深厚底蕴，从而得以构建如 e-git-zain (npm CLI)、Zest (Electron)、StackRay (Chrome 插件) 等复杂的工具以及使用 Next.js 和 Express.js 编写的全栈 Web 应用程序。",
+            "stack": [
+                "Next.js",
+                "Electron.js",
+                "AI Assisted",
+                "Prompt Engineering",
+                "Express.js"
+            ]
+        }
+    ]
+}

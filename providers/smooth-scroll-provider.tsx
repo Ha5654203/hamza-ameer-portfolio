@@ -43,6 +43,37 @@ export default function SmoothScroll({
     };
   }, []);
 
+  useEffect(() => {
+    if (!lenis) return;
+
+    const handleHashScroll = () => {
+      const hash = window.location.hash;
+      if (hash) {
+        const targetId = hash.replace("#", "");
+        const elem = document.getElementById(targetId);
+        if (elem) {
+          setTimeout(() => {
+            lenis.start();
+            lenis.scrollTo(elem, {
+              offset: -80,
+              duration: 1.5,
+              immediate: false,
+            });
+          }, 800);
+        }
+      }
+    };
+
+    // Delay slightly to coordinate with preloader / transition exit
+    const timer = setTimeout(handleHashScroll, 500);
+
+    window.addEventListener("hashchange", handleHashScroll);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("hashchange", handleHashScroll);
+    };
+  }, [lenis]);
+
   return (
     <LenisContext.Provider value={lenis}>
       {children}
