@@ -64,20 +64,22 @@ function StackItemIcon({ item, size = 20 }: { item: StackItem; size?: number }) 
 export default function Stack() {
     const { content, dict } = useLanguage();
 
+    const stackContent = content.stack as any;
+
     const categories = [
         {
             title: "CAD & 3D Simulation",
-            items: content.stack?.cad_simulation || content.stack?.frontend || [],
+            items: stackContent?.cad_simulation || stackContent?.frontend || [],
         },
         {
             title: "Bioenergy & Hydrogen Engineering",
-            items: content.stack?.bioenergy_engineering || content.stack?.backend || [],
+            items: stackContent?.bioenergy_engineering || stackContent?.backend || [],
         },
         {
             title: "Energy Audit & Load Management",
-            items: content.stack?.audit_management || content.stack?.database || [],
+            items: stackContent?.audit_management || stackContent?.database || [],
         },
-    ].filter((cat) => cat.items.length > 0);
+    ].filter((cat) => cat.items && cat.items.length > 0);
 
     return (
         <section className="w-full bg-background text-foreground overflow-hidden relative py-16 md:py-24 lg:py-32 xl:py-40 2xl:py-36">
