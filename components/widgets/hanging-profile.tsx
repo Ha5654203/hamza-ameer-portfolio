@@ -169,19 +169,20 @@ export function HangingProfile() {
       >
         <div className="w-20 h-20 rounded-full overflow-hidden border border-foreground/20 mb-3 bg-foreground flex items-center justify-center pointer-events-none group-hover:border-foreground/40 transition-colors duration-300">
           <Image
-            src="/logo.png"
-            alt="Zain Ali Mughal Logo"
+            src="/About ME pROFILE iMAGE.jpeg"
+            alt="Muhammad Hamza Ameer Profile"
             width={80}
             height={80}
-            className="object-cover w-full h-full"
+            unoptimized
+            className="object-cover object-top w-full h-full rounded-full"
           />
         </div>
         <div className="flex flex-col items-center gap-1 pointer-events-none">
           <span className="text-xs font-bold tracking-[0.2em] text-foreground/80">
-            ZAIN ALI
+            HAMZA AMEER
           </span>
           <span className="text-[10px] uppercase tracking-wider text-muted-foreground">
-            DEVELOPER
+            RESEARCHER
           </span>
         </div>
 

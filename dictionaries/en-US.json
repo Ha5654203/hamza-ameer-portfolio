@@ -2,7 +2,7 @@
     "nav": {
         "home": "Home",
         "about": "About",
-        "stack": "Stack",
+        "stack": "Skills & Tools",
         "projects": "Projects",
         "roadmap": "Roadmap",
         "contact": "Contact",
@@ -10,7 +10,7 @@
     },
     "title": {
         "about": "About",
-        "stack": "Stack",
+        "stack": "Skills & Tools",
         "projects": "Projects",
         "roadmap": "Roadmap",
         "contact": "Contact"

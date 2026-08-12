@@ -1,18 +1,17 @@
 {
     "nav": {
         "home": "ہوم",
-        "about": "میرے بارے میں",
-        "stack": "ٹیکنالوجی",
+        "about": "تعارف",
+        "stack": "Skills & Tools",
         "projects": "پروجیکٹس",
-        "roadmap": "روڈ میپ",
-        "contact": "رابطہ کریں",
-        "community": "کمیونٹی"
+        "roadmap": "تجربہ و سفر",
+        "contact": "رابطہ کریں"
     },
     "title": {
-        "about": "میرے بارے میں",
-        "stack": "ٹیکنالوجی",
+        "about": "تعارف",
+        "stack": "Skills & Tools",
         "projects": "پروجیکٹس",
-        "roadmap": "روڈ میپ",
+        "roadmap": "تعلیم و سفر",
         "contact": "رابطہ کریں"
     },
     "scrollDown": "اسکرول",

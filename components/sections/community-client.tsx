@@ -539,7 +539,7 @@ export function CommunityClient() {
                   <Share2 className="h-8 w-8 text-background" />
                 </div>
                 <h3 className="text-xl font-bold uppercase tracking-tight text-foreground mb-2">
-                  mughal.dev channel
+                  Hamza Ameer WhatsApp
                 </h3>
                 <p className="text-xs text-muted-foreground mb-6 max-w-[240px]">
                   {text.joinSub}
@@ -547,7 +547,7 @@ export function CommunityClient() {
 
                 {/* WhatsApp Link Button */}
                 <a
-                  href="https://whatsapp.com/channel/0029VbBUVv35fM5eAnXw3w2D"
+                  href="https://wa.me/923012411381"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 h-12 rounded-xl bg-foreground text-background font-bold text-sm tracking-wide uppercase transition-all duration-300 hover:bg-foreground/90 hover:scale-[1.02] active:scale-[0.98] shadow-lg relative overflow-hidden group/btn"

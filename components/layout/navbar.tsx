@@ -7,6 +7,7 @@ import { motion, useScroll, useTransform, useMotionTemplate } from "framer-motio
 import LanguageSwitcher from "@/components/widgets/language-switcher";
 import ThemeSwitcher from "@/components/widgets/theme-switcher";
 import { usePathname } from "next/navigation";
+import { Download } from "lucide-react";
 import { useLanguage } from "@/providers/language-provider";
 import { useLenis } from "@/providers/smooth-scroll-provider";
 import { useTransition } from "@/providers/transition-provider";
@@ -68,9 +69,8 @@ export default function Navbar() {
       { name: dict.nav.stack, href: isComm ? `/${language}#stack` : "#stack" },
       { name: dict.nav.projects, href: isComm ? `/${language}#projects` : "#projects" },
       { name: dict.nav.roadmap, href: isComm ? `/${language}#roadmap` : "#roadmap" },
+      { name: "Certificates", href: isComm ? `/${language}#certificates` : "#certificates" },
       { name: dict.nav.contact, href: isComm ? `/${language}#contact` : "#contact" },
-      { name: dict.nav.community || "Community", href: `/${language}/community` },
-      { name: "Pricing", href: `/${language}/pricing` },
     ];
   }, [dict.nav, pathname, language]);
 
@@ -389,21 +389,27 @@ export default function Navbar() {
           <Link
             href={pathname.includes("/community") ? `/${language}` : "#home"}
             onClick={(e) => handleLinkClick(e, pathname.includes("/community") ? `/${language}` : "#home")}
-            className="relative z-110 flex items-center gap-2.5 group"
+            className="relative z-110 flex items-center gap-3 group"
           >
-            <Image
-              src="/logo.png"
-              alt="Zain Ali Mughal Logo"
-              width={28}
-              height={28}
-              className="object-contain transition-all duration-300 group-hover:scale-105"
-            />
-            <span className="text-xl sm:text-2xl font-black tracking-tighter uppercase text-foreground transition-all duration-300 group-hover:opacity-70">
-              zain
+            <span className="flex items-center justify-center w-8 h-8 rounded-full bg-foreground text-background font-black text-xs tracking-tighter shadow-md transition-transform duration-300 group-hover:scale-110">
+              HA
+            </span>
+            <span className="text-lg sm:text-xl font-black tracking-tighter uppercase text-foreground transition-all duration-300 group-hover:opacity-70">
+              HAMZA AMEER
             </span>
           </Link>
 
-          <div className="flex items-center gap-6 relative z-110">
+          <div className="flex items-center gap-3 sm:gap-4 relative z-110">
+            <a
+              href="/Muhammad_Hamza_Ameer_CV.pdf"
+              download="Muhammad_Hamza_Ameer_CV.pdf"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-foreground/30 bg-background/50 backdrop-blur-md text-[11px] font-mono tracking-wider uppercase font-bold text-foreground hover:bg-foreground hover:text-background transition-all duration-300 shadow-sm"
+              title="Download Muhammad Hamza Ameer CV"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>CV</span>
+            </a>
+
             <LanguageSwitcher />
             <ThemeSwitcher />
             
@@ -475,17 +481,17 @@ export default function Navbar() {
               Get in touch
             </p>
             <h3 className="menu-info-item text-lg md:text-xl font-bold tracking-tight text-foreground">
-              <a href={`mailto:${content?.contact?.email || "devmughal8@gmail.com"}`} className="hover:underline">
-                {content?.contact?.email || "devmughal8@gmail.com"}
+              <a href={`mailto:${content?.contact?.email || "ha5654203@gmail.com"}`} className="hover:underline">
+                {content?.contact?.email || "ha5654203@gmail.com"}
               </a>
             </h3>
             <h3 className="menu-info-item text-xs md:text-sm font-mono text-muted-foreground uppercase tracking-widest leading-relaxed">
-              Gujrat, Punjab, Pakistan
+              Chashma Barrage, Mianwali, Pakistan
             </h3>
 
             <div className="flex flex-wrap gap-4 mt-2">
               <a
-                href="https://whatsapp.com/channel/0029VbBUVv35fM5eAnXw3w2D"
+                href="https://wa.me/923012411381"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="menu-info-item text-xs font-mono uppercase tracking-wider text-muted-foreground hover:text-foreground transition-colors"
@@ -493,18 +499,18 @@ export default function Navbar() {
                 WhatsApp
               </a>
               <a
-                href="https://www.skool.com/@zain-ali-2909"
+                href="https://www.linkedin.com/in/hamza-ameer-519318381?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="menu-info-item text-xs font-mono uppercase tracking-wider text-muted-foreground hover:text-foreground transition-colors"
               >
-                Skool
+                LinkedIn
               </a>
             </div>
           </div>
 
           {/* Links column */}
-          <div className="flex flex-col items-start md:items-end gap-0.5 sm:gap-1 w-full md:w-auto pb-4 self-center">
+          <div className="flex flex-col items-start md:items-end justify-center gap-1 sm:gap-2 w-full md:w-auto pb-4 self-center pr-4 sm:pr-8 md:pr-12">
             {navLinks.map((link, idx) => (
               <Link
                 key={link.name}
@@ -514,7 +520,7 @@ export default function Navbar() {
                 }}
                 onClick={(e) => handleLinkClick(e, link.href)}
                 onMouseEnter={() => handleLinkMouseEnter(idx)}
-                className="relative font-serif italic text-2xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight uppercase font-medium text-foreground hover:opacity-60 transition-opacity duration-200 py-0.5 sm:py-1 block overflow-visible w-max"
+                className="relative font-serif italic text-2xl sm:text-3xl md:text-4xl lg:text-5xl tracking-tight uppercase font-medium text-foreground hover:opacity-60 transition-opacity duration-200 py-0.5 sm:py-1 block overflow-hidden whitespace-nowrap text-left md:text-right"
               >
                 {link.name}
               </Link>

@@ -416,10 +416,9 @@ export const pricing = {
 };
 
 export const socialLinks = [
-  { label: "WhatsApp", href: "https://whatsapp.com/channel/0029VbBUVv35fM5eAnXw3w2D" },
-  { label: "Skool", href: "https://www.skool.com/@zain-ali-2909" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/zain-ali-2909" },
-  { label: "GitHub", href: "https://github.com/devmughal8" },
+  { label: "WhatsApp", href: "https://wa.me/923012411381" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/hamza-ameer-519318381?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
+  { label: "Email", href: "mailto:ha5654203@gmail.com" },
 ];
 
 export const footerLinks = [

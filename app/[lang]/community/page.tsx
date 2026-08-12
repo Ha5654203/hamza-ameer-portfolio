@@ -5,34 +5,34 @@ import { CommunityClient } from "@/components/sections/community-client";
 
 const METADATA_LOCALES: Record<string, { title: string; description: string; name: string }> = {
   en: {
-    title: "Mughal.dev AI Community — Learn Prompt & Vibe Coding",
-    description: "Join Zain Ali Mughal's AI Orchestration community. Master prompt engineering, Vibe Coding, solution building, and Chrome extensions.",
-    name: "MUGHAL.DEV AI Community"
+    title: "Muhammad Hamza Ameer — Energy Engineering Research & Projects",
+    description: "Connect with Muhammad Hamza Ameer. Explore waste-to-energy research, biogas systems, energy audits, and clean technology.",
+    name: "Muhammad Hamza Ameer Research"
   },
   tr: {
-    title: "Mughal.dev Yapay Zeka Topluluğu — Vibe Coding & Prompt",
-    description: "Zain Ali Mughal'in Yapay Zeka Orkestrasyon topluluğuna katılın. İstem mühendisliği, Vibe Coding ve Chrome uzantılarını öğrenin.",
-    name: "MUGHAL.DEV Yapay Zeka Topluluğu"
+    title: "Muhammad Hamza Ameer — Enerji Mühendisliği Araştırmaları",
+    description: "Muhammad Hamza Ameer ile iletişime geçin. Atıktan enerjiye araştırma, biyogaz sistemleri ve temiz teknoloji projeleri.",
+    name: "Muhammad Hamza Ameer Araştırma"
   },
   ja: {
-    title: "Mughal.dev AIコミュニティ — プロンプト設計と自動化の学習",
-    description: "AIオーケストレーションコミュニティ。プロンプトエンジニアリング、Vibe Coding、ソリューション構築、Chrome拡張機能を習得。",
-    name: "MUGHAL.DEV AIコミュニティ"
+    title: "Muhammad Hamza Ameer — エネルギー工学研究とプロジェクト",
+    description: "Muhammad Hamza Ameerとの連絡。廃棄物エネルギー変換研究、バイオガスシステム、クリーンテクノロジー。",
+    name: "Muhammad Hamza Ameer 研究"
   },
   id: {
-    title: "Komunitas AI Mughal.dev — Belajar Prompt & Vibe Coding",
-    description: "Bergabunglah dengan komunitas Orkestrasi AI. Kuasai rekayasa prompt, Vibe Coding, pembangunan solusi, dan ekstensi Chrome.",
-    name: "Komunitas AI MUGHAL.DEV"
+    title: "Muhammad Hamza Ameer — Penelitian & Proyek Teknik Energi",
+    description: "Terhubung dengan Muhammad Hamza Ameer. Penelitian limbah-ke-energi, sistem biogas, audit energi, dan teknologi bersih.",
+    name: "Penelitian Muhammad Hamza Ameer"
   },
   "zh-CN": {
-    title: "Mughal.dev AI 协同开发社区 — 提示词与 Vibe Coding",
-    description: "加入 Zain Ali Mughal 的 AI 协同开发社区。掌握提示词工程、氛围编码、解决方案构建和 Chrome 浏览器插件开发。",
-    name: "MUGHAL.DEV AI 协同开发社区"
+    title: "Muhammad Hamza Ameer — 能源工程研究与项目",
+    description: "与 Muhammad Hamza Ameer 取得联系。探索废物转能源研究、沼气系统、能源审计和清洁技术。",
+    name: "Muhammad Hamza Ameer 研究"
   },
   ur: {
-    title: "Mughal.dev اے آئی کمیونٹی — پرامپٹ ڈیزائن اور وائب کوڈنگ",
-    description: "اے آئی اورکیسٹریشن کمیونٹی میں شامل ہوں۔ پرامپٹ انجینئرنگ، وائب کوڈنگ، سلوشن بلڈنگ، اور کروم ایکسٹینشنز سیکھیں۔",
-    name: "MUGHAL.DEV اے آئی کمیونٹی"
+    title: "محمد حمزہ امیر — توانائی انجینئرنگ تحقیق اور پروجیکٹس",
+    description: "محمد حمزہ امیر کے ساتھ رابطہ کریں۔ پائیدار فضلہ سے توانائی کی تحقیق، بائیوگیس سسٹمز اور کلین ٹیکنالوجی۔",
+    name: "محمد حمزہ امیر ریسرچ"
   }
 };
 
@@ -99,15 +99,15 @@ export default async function CommunityPage({
     "url": `https://mughal.dev/${lang}/community`,
     "author": {
       "@type": "Person",
-      "name": "Zain Ali Mughal",
-      "url": `https://mughal.dev/${lang}`
+      "name": "Muhammad Hamza Ameer",
+      "url": `https://zain-mughal-brown.vercel.app/${lang}`
     },
     "publisher": {
-      "@type": "Organization",
-      "name": "MUGHAL.DEV",
+      "@type": "Person",
+      "name": "Muhammad Hamza Ameer",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://mughal.dev/logo.png"
+        "url": "https://zain-mughal-brown.vercel.app/logo.png"
       }
     }
   };

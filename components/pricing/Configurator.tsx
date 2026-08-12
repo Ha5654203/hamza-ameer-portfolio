@@ -198,12 +198,12 @@ This is a custom estimate based on your selected options. The final price is con
         {/* Actions */}
         <div className="px-6 py-5 flex flex-col sm:flex-row gap-3">
           <a
-            href="https://whatsapp.com/channel/0029VbBUVv35fM5eAnXw3w2D"
+            href="https://wa.me/923012411381"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 bg-foreground text-background py-3.5 text-center text-[10px] font-mono uppercase tracking-widest hover:opacity-90 transition-opacity"
           >
-            Talk to Zain
+            Talk to Hamza
           </a>
           <button
             onClick={() => {

@@ -4,26 +4,27 @@ import { useRef, useState, useCallback } from "react";
 import Image from "next/image";
 import { useScroll, useTransform, useMotionTemplate, motion } from "framer-motion";
 import { useLanguage } from "@/providers/language-provider";
-import { ArrowRight, Mouse } from "lucide-react";
+import { ArrowRight, Mouse, Download } from "lucide-react";
 import { ContactModal } from "@/components/modals/contact-modal";
 import { InteractiveParticles } from "@/components/effects/interactive-particles";
 
 const TRACK_1 = [
-    "/hero-slider/slider-1.png",
-    "/hero-slider/slider-2.png",
-    "/hero-slider/slider-3.png",
-    "/hero-slider/slider-4.png",
-    "/hero-slider/slider-5.png",
-    "/hero-slider/slider-6.png",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.14 PM (1).jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.14 PM.jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.15 PM (1).jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.15 PM.jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.16 PM.jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.17 PM (1).jpeg",
 ] as const;
 
 const TRACK_2 = [
-    "/hero-slider/slider-7.png",
-    "/hero-slider/slider-8.png",
-    "/hero-slider/slider-9.png",
-    "/hero-slider/slider-10.jpeg",
-    "/hero-slider/slider-11.jpeg",
-    "/hero-slider/slider-12.jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.17 PM (2).jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.17 PM.jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.18 PM (1).jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.18 PM (2).jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.18 PM.jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.19 PM (1).jpeg",
+    "/updated heri pictures/WhatsApp Image 2026-08-12 at 1.40.19 PM.jpeg",
 ] as const;
 
 const COL_1_IMAGES = [...TRACK_1, ...TRACK_1];
@@ -58,7 +59,7 @@ export default function Hero() {
 
             <motion.div
                 style={{ opacity }}
-                className="absolute top-0 right-6 sm:right-12 md:right-16 lg:right-24 xl:right-36 2xl:right-48 bottom-0 h-full w-55 sm:w-65 md:w-85 lg:w-100 xl:w-110 2xl:w-120 flex gap-3 sm:gap-4 px-2 overflow-hidden z-5 pointer-events-none select-none opacity-[0.22] dark:opacity-[0.28] mix-blend-luminosity"
+                className="absolute top-0 right-0 sm:right-4 md:right-8 lg:right-12 xl:right-16 bottom-0 h-full w-48 sm:w-56 md:w-72 lg:w-88 xl:w-96 flex gap-3 sm:gap-4 px-2 overflow-hidden z-5 pointer-events-none select-none opacity-[0.22] dark:opacity-[0.28] mix-blend-luminosity"
             >
                 <div className="max-md:hidden flex-1 h-full overflow-hidden relative">
                     <motion.div
@@ -74,7 +75,7 @@ export default function Hero() {
                             <div key={idx} className="w-full aspect-3/4 relative overflow-hidden rounded-4xl border border-border/5">
                                 <Image
                                     src={src}
-                                    alt="Zain Ali Mughal - Full-Stack Developer Showcase"
+                                    alt="Muhammad Hamza Ameer - Energy Engineering Researcher"
                                     fill
                                     sizes="(max-width: 768px) 0px, (max-width: 1280px) 20vw, 12vw"
                                     priority
@@ -99,7 +100,7 @@ export default function Hero() {
                             <div key={idx} className="w-full aspect-3/4 relative overflow-hidden rounded-4xl border border-border/5">
                                 <Image
                                     src={src}
-                                    alt="Zain Ali Mughal - Full-Stack Developer Showcase"
+                                    alt="Muhammad Hamza Ameer - Energy Engineering Researcher"
                                     fill
                                     sizes="(max-width: 640px) 45vw, (max-width: 1280px) 20vw, 12vw"
                                     priority
@@ -145,13 +146,13 @@ export default function Hero() {
                     </div>
                 </div>
 
-                <div className="w-full mt-auto flex flex-col justify-center relative z-20 mix-blend-difference">
+                <div className="w-full max-w-xl md:max-w-2xl lg:max-w-3xl xl:max-w-4xl mt-auto flex flex-col justify-center relative z-20">
                     <div className="overflow-hidden">
-                        <h1 className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl 3xl:text-[140px] font-black tracking-tighter leading-[0.85] text-foreground uppercase whitespace-nowrap">
-                            Zain Ali
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-[110px] font-black tracking-tighter leading-[0.88] text-foreground uppercase">
+                            Muhammad
                             <br />
                             <span className="text-foreground/80">
-                                Mughal
+                                Hamza Ameer
                             </span>
                         </h1>
                     </div>

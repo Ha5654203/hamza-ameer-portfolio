@@ -1,179 +1,72 @@
 {
     "about": {
-        "intro": "私は、エンドツーエンドで**本番環境に対応した**Webサイト、アプリケーション、開発者ツールを構築する*フルスタックWeb開発者*です。",
-        "description": "**5年の実務経験**を持ち、洗練された*アニメーション駆動のフロントエンド*から、堅牢な**Node.js/Express**バックエンド、SQL/NoSQLデータベース、サーバーレス機能まで、フルスタックで対応します。*mughal.dev*の創設者であり、複数の**公開されたnpmパッケージ**、CLIツール、ブラウザ拡張機能の作者です。",
-        "full": "こんにちは、**Zain Ali Mughal**です。パキスタンのパンジャーブ州グジュラート出身のフルスタックWeb開発者で、本番環境対応のWebサイト、Webアプリケーション、および開発者ツールをエンドツーエンドで構築する**5年間**の実務経験があります。\n\nフロントエンド（*React*, *Next.js*, *GSAP*, *Three.js*を使用した洗練されたアニメーション駆動のインターフェース）から、バックエンド（堅牢な**Node.js/Express**サーバー、SQL/NoSQLデータベース、サーバーレス機能）まで、フルスタックの全レイヤーを得意としています。\n\n開発者コミュニティ*mughal.dev*の創設者であり、複数の**公開されたnpmパッケージ**、CLIツール、ブラウザ拡張機能、およびElectronデスクトップアプリケーションを開発・リリースしてきました。\n\n主な実績には、Git/GitHubのワークフローを自動化するnpm CLIツール**e-git-zain**、システム自動化のためのデスクトップアプリ**Zest**、Webサイトの技術スタック・SEO・アクセシビリティを検出するChrome拡張機能**StackRay**などがあります。\n\n私は**クリーンアーキテクチャ**、**優れた開発者体験（DX）**、そして大規模で高速かつ保守性の高いシステム構築に情熱を注いでいます。"
+        "intro": "I'm an *Undergraduate Energy Engineer* specializing in **sustainable waste-to-energy systems**, biogas technology, and energy efficiency solutions.",
+        "description": "Undergraduate Energy Engineer specializing in sustainable waste-to-energy systems, biogas technology, and energy efficiency solutions.",
+        "full": "Hi, I'm **Muhammad Hamza Ameer** — an Undergraduate Energy Engineer from Chashma Barrage, Mianwali, Pakistan, currently studying at **UET Peshawar** (2022–2026).\n\nI specialize in *sustainable waste-to-energy systems*, *biogas technology*, and *energy efficiency solutions*. My work focuses on converting organic waste and aluminum scrap into clean, sustainable energy resources.\n\nI have hands-on experience from my internship at **GreenWend Energy Pvt Ltd** (Jun 2024 – Sep 2024, Peshawar), where I served as an Energy Engineering Researcher.\n\nMy Final Year Project — the **Integrated Waste Valorization System** — was awarded *Best Research FYP* by the US-Pakistan Centre for Advanced Studies in Energy (USPCAS-E), UET Peshawar in 2026. The system integrates a Bio-Digester, Photo-Bio Reactor, Bio-Diesel Extraction unit, and Hydrogen Reactor to produce multi-fuel clean energy from organic and aluminum waste.\n\nI care deeply about **energy conservation**, **clean energy innovation**, and building solutions that are sustainable, efficient, and impactful at scale."
     },
     "manifesto": [
-        "RADICAL TRANSPARENCY",
-        "INTENTIONAL MINIMALISM",
-        "ARCHITECTURAL INTEGRITY",
-        "FIRST PRINCIPLES THINKING",
-        "PERFORMANCE WITHOUT COMPROMISE",
-        "SCALABLE VISION"
+        "SUSTAINABLE WASTE-TO-ENERGY",
+        "BIOGAS & HYDROGEN INNOVATION",
+        "ENERGY CONSERVATION & EFFICIENCY",
+        "ALUMINUM WASTE VALORIZATION",
+        "CLEAN ENERGY INNOVATION",
+        "BEST RESEARCH FYP 2026"
     ],
     "projects": [
         {
             "id": "1",
-            "title": "Ultimate Empire",
-            "category": "コースWebサイト",
-            "year": "2025",
-            "description": "Ultimate Empireは、ユーザーが「SNSでオーガニックに成長する方法」コースに登録できるWebアプリケーションです。オーガニックかつ効果的にSNSのプレゼンスを高めるためのカリキュラムを提供します。",
-            "image": "/projects/Project1.PNG",
-            "demo": "https://www.ultimate-empire.online/",
+            "title": "Biogas Bio-digester System",
+            "category": "Bioenergy System",
+            "year": "2026",
+            "description": "Anaerobic digester chamber designed for agricultural organic waste stabilization, high-purity methane capture, and organic bio-fertilizer recovery.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM.jpeg",
             "stack": [
-                "React",
-                "GSAP",
-                "Lenis"
+                "Anaerobic Digestion",
+                "Organic Waste",
+                "Methane Capture",
+                "Biogas"
             ]
         },
         {
             "id": "2",
-            "title": "Mughal.Dev Portfolio",
-            "category": "クリエイティブポートフォリオ",
-            "year": "2025",
-            "description": "開発者としてのスキル、ビジュアルプロジェクト、インタラクティブなアニメーション、および直接の問い合わせフォームを統合したクリエイティブなポートフォリオWebサイト。",
-            "image": "/projects/project2.PNG",
-            "demo": "https://mughal-dev-web-portfolio.vercel.app/",
+            "title": "Algae Photo-Bioreactor Loop",
+            "category": "Photobiological Reactor",
+            "year": "2026",
+            "description": "Automated tubular photobiological reactor with specialized LED photoperiods to maximize microalgae cultivation and carbon sequestration.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (1).jpeg",
             "stack": [
-                "React",
-                "GSAP",
-                "Lenis",
-                "Three.js"
+                "Photobioreactor",
+                "Algae Cultivation",
+                "Carbon Capture",
+                "SolidWorks"
             ]
         },
         {
             "id": "3",
-            "title": "BEAUTY STUDIO by Aqsa",
-            "category": "美容サロンWebサイト",
-            "year": "2024",
-            "description": "完全にレスポンシブなレイアウト、滑らかなフェードインアニメーション、および洗練されたプロフェッショナルな外観を備えたモダンな美容スタジオのWebサイト。",
-            "image": "/projects/project3.PNG",
-            "demo": "https://beauty-studio-pro.vercel.app/",
+            "title": "Algae Lipids Biodiesel Extractor",
+            "category": "Chemical Refining Loop",
+            "year": "2026",
+            "description": "Transesterification refining loop converting raw microalgae biomass lipids into clean-burning ASTM-grade biodiesel fuel.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (2).jpeg",
             "stack": [
-                "Vue 3",
-                "Anime.js",
-                "Canvas"
+                "Transesterification",
+                "Biodiesel Refining",
+                "Biomass Conversion",
+                "ASTM Testing"
             ]
         },
         {
             "id": "4",
-            "title": "Alex Morgan Portfolio",
-            "category": "フリーランサーポートフォリオ",
-            "year": "2024",
-            "description": "デジタルフリーランサーのAlex Morgan向けに構築された、高度なデザイン要素、動的なプロジェクトショーケース、およびコンタクト経路を備えた高性能ポートフォリオ。",
-            "image": "/projects/project4.PNG",
-            "demo": "https://alex-m-orgon-portfolio-reacts-ts-7g.vercel.app/",
-            "stack": [
-                "React",
-                "Anime.js",
-                "GSAP",
-                "Lenis",
-                "Three.js",
-                "TypeScript"
-            ]
-        },
-        {
-            "id": "5",
-            "title": "Mughal Dev Bento Portfolio",
-            "category": "Bento Gridポートフォリオ",
-            "year": "2024",
-            "description": "モジュール式のBento Grid（弁当箱型グリッド）レイアウトで設計された、インタラクティブな1ページの個人ポートフォリオWebサイト。",
-            "image": "/projects/Project5.PNG",
-            "demo": "https://ui-ux-portfolio-rho.vercel.app/",
-            "stack": [
-                "React",
-                "Anime.js",
-                "GSAP",
-                "Lenis"
-            ]
-        },
-        {
-            "id": "6",
-            "title": "Chuzi Wisher",
-            "category": "ジェネレーターツール",
-            "year": "2024",
-            "description": "大切な人へのユニークなデジタル誕生日メッセージカードを簡単に作成・共有できる、エレガントでインタラクティブな誕生日カード作成ツール。",
-            "image": "/projects/project6.PNG",
-            "demo": "https://chuzi-wisher.vercel.app/",
-            "stack": [
-                "JavaScript",
-                "GSAP",
-                "Lenis"
-            ]
-        },
-        {
-            "id": "7",
-            "title": "Bukhari Designers",
-            "category": "代理店Webサイト",
-            "year": "2025",
-            "description": "世界中のクライアントに高品質なグラフィック & UI/UXデザインサービスを提供するBukhari Designersの公式エージェンシーサイト。",
-            "image": "/projects/project7.PNG",
-            "demo": "https://www.bukharidesigns.com/",
-            "stack": [
-                "JavaScript",
-                "GSAP",
-                "Lenis",
-                "React TS"
-            ]
-        },
-        {
-            "id": "8",
-            "title": "StackRay",
-            "category": "Chrome拡張機能",
+            "title": "Aluminum-Waste Hydrogen Reactor",
+            "category": "Gas Synthesis Reactor",
             "year": "2026",
-            "description": "ブラウザのサイドパネルで完全に動作するクライアントサイドのWebサイト分析拡張機能。Ctrl+Shift+Yで起動し、デザイン、パフォーマンス、コンソールログなどを一覧表示します。",
-            "image": "/projects/stackray.png",
-            "repo": "https://github.com/usernamezain/Stack-Ray",
+            "description": "Catalytic aluminum-water gas synthesis reactor producing high-yield hydrogen gas on-demand from scrap aluminum waste. Awarded Best Research FYP by USPCAS-E, UET Peshawar.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.54 PM.jpeg",
             "stack": [
-                "TypeScript",
-                "Chrome Extension",
-                "AI",
-                "TailwindCSS"
-            ]
-        },
-        {
-            "id": "9",
-            "title": "Nancy Bot",
-            "category": "WhatsAppプラットフォーム",
-            "year": "2026",
-            "description": "Node.jsとBaileysで構築された高性能かつマルチテナント対応のWhatsAppボットシステム。PM2を使用した自動プロセス復旧、拡張可能なプラグイン構造、Chat-Opsコマンドを搭載。",
-            "image": "/projects/nancy-bot.png",
-            "stack": [
-                "Node.js",
-                "Sequelize",
-                "SQLite",
-                "Docker",
-                "PM2"
-            ]
-        },
-        {
-            "id": "10",
-            "title": "Zest",
-            "category": "デスクトップアプリ",
-            "year": "2026",
-            "description": "キーボードをPC全体の直接コマンドインターフェースに変えるElectronアプリ。ショートカットにより、アプリ起動やスクリプト実行を100%ローカルかつプライベートに行うことができます。",
-            "image": "/projects/zest.png",
-            "demo": "https://zest-soon.vercel.app/",
-            "stack": [
-                "Electron",
-                "JavaScript",
-                "Node.js",
-                "CSS"
-            ]
-        },
-        {
-            "id": "11",
-            "title": "Ayesha Portfolio",
-            "category": "WordPress開発者ポートフォリオ",
-            "year": "2025",
-            "description": "WordPress開発者Ayeshaのポートフォリオ。Lovable AIで作成され、彼女のデザイン実績、カスタムテーマ、プロフェッショナルなスキルを紹介しています。",
-            "image": "/projects/ayesha-portfolio.png",
-            "demo": "https://ayeshoo-chuzi.vercel.app/",
-            "stack": [
-                "Lovable",
-                "React",
-                "TailwindCSS"
+                "Hydrogen Synthesis",
+                "Gas Reactor",
+                "Waste-to-Energy",
+                "USPCAS-E Winner"
             ]
         }
     ],
@@ -181,45 +74,41 @@
         {
             "id": "01",
             "year": "2022",
-            "description": "高校時代にC#を使用したオブジェクト指向プログラミングの授業を通じて、初めてソフトウェア開発に触れました。これにより、プログラミングロジックと問題解決の基礎を築きました。",
+            "description": "Enrolled at **UET Peshawar** for *Undergraduate Energy Engineering* (2022–2026). Joined as a *Student Member International* of the **Association of Energy Engineers (AEE)**, Georgia. Began foundational coursework in energy systems, thermodynamics, and sustainability.",
             "stack": [
-                "C#"
+                "Energy Systems",
+                "Thermodynamics",
+                "AEE Member"
             ]
         },
         {
             "id": "02",
             "year": "2023",
-            "description": "Web開発インターンシップに参加し、HTML、CSS、ASP.NET、MySQLを使用して静的および動的Webサイトを構築しました。本番プロジェクトを通じて、UI開発およびデータベース統合のスキルを強化しました。",
+            "description": "Attended the **5th International Conference on Sustainable Energy Technologies (ICSET)** organized by *USPCAS-E, UET Peshawar*. Deepened expertise in *sustainable energy technologies*, renewable systems, and engineering research methodologies.",
             "stack": [
-                "HTML",
-                "CSS",
-                "ASP.NET",
-                "MySQL"
+                "ICSET 2023",
+                "Sustainable Energy",
+                "Research"
             ]
         },
         {
             "id": "03",
-            "year": "2025",
-            "description": "モダンなフルスタック開発へ移行し、React、Node.js、Tailwind CSS、MongoDBを使用してフリーランスのクライアント向けにWebサイトやアプリケーションを構築しました。パフォーマンスとクリーンなUI/UXに焦点を当て、GSAPとThree.jsでアニメーション駆動のレスポンシブインターフェースを提供しました。",
+            "year": "2024",
+            "description": "Completed an internship as an **Energy Engineering Researcher** at *GreenWend Energy Pvt Ltd* (Jun–Sep 2024, Peshawar, On-site). Attended the **National Conference on Biogas Technologies** organized by *USPCAS-E, UET Peshawar*. Applied skills in energy auditing, load calculation, and biogas technology.",
             "stack": [
-                "React",
-                "Node.js",
-                "TailwindCSS",
-                "MongoDB",
-                "GSAP",
-                "Three.js"
+                "GreenWend Energy",
+                "Biogas",
+                "Energy Audit"
             ]
         },
         {
             "id": "04",
             "year": "2026",
-            "description": "独立した開発者として、AI支援開発（Antigravity IDE、Cursor、Trae AI、Kiro AI、Lovable、ChatGPT、Claude、Geminiなど）を習熟。プロンプトエンジニアリングを深く学び、e-git-zain (npm CLI)、Zest (Electron)、StackRay (Chrome拡張)などの複雑なツールを構築する高度なプロンプトを作成するスキルを確立しました。",
+            "description": "Completed the **Integrated Waste Valorization System** Final Year Project, earning the *Best Research FYP* award from **USPCAS-E, UET Peshawar**. The system integrates a *Bio-Digester*, *Photo-Bio Reactor*, *Bio-Diesel Extraction*, and *Hydrogen Reactor* for clean multi-fuel energy production from waste.",
             "stack": [
-                "Next.js",
-                "Electron.js",
-                "AI Assisted",
-                "Prompt Engineering",
-                "Express.js"
+                "Waste-to-Energy",
+                "Biogas",
+                "Best Research FYP"
             ]
         }
     ]

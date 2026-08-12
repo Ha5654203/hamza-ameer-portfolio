@@ -2,7 +2,7 @@
     "nav": {
         "home": "ホーム",
         "about": "私について",
-        "stack": "技術スタック",
+        "stack": "Skills & Tools",
         "projects": "プロジェクト",
         "roadmap": "ロードマップ",
         "contact": "お問い合わせ",
@@ -10,7 +10,7 @@
     },
     "title": {
         "about": "私について",
-        "stack": "技術スタック",
+        "stack": "Skills & Tools",
         "projects": "プロジェクト",
         "roadmap": "ロードマップ",
         "contact": "お問い合わせ"

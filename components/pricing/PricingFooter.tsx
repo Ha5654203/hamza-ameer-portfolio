@@ -60,15 +60,15 @@ export function PricingFooter() {
               className="text-4xl md:text-5xl font-black uppercase tracking-tighter leading-none mb-4"
               style={{ fontFamily: "'Boldonse', Georgia, serif" }}
             >
-              Zain Ali
+              Muhammad Hamza
               <br />
-              Mughal
+              Ameer
             </h2>
             <p className="text-[10px] font-mono uppercase tracking-[0.25em] text-white/40 mt-4 max-w-xs leading-relaxed">
-              Full-Stack Developer — 5 years experience building production-ready products.
+              Energy Engineering Researcher — Undergraduate at UET Peshawar.
             </p>
             <p className="text-[10px] font-mono uppercase tracking-[0.25em] text-white/40 mt-3">
-              Gujrat, Punjab, Pakistan
+              Chashma Barrage, Mianwali, Pakistan
             </p>
           </div>
 
@@ -93,10 +93,10 @@ export function PricingFooter() {
           <div className="footer-col">
             <p className="text-[9px] font-mono uppercase tracking-[0.35em] text-white/40 mb-6">Get In Touch</p>
             <a
-              href="mailto:devmughal8@gmail.com"
+              href="mailto:ha5654203@gmail.com"
               className="text-lg font-bold tracking-tight hover:opacity-60 transition-opacity duration-200 block mb-8"
             >
-              devmughal8@gmail.com
+              ha5654203@gmail.com
             </a>
             <p className="text-[9px] font-mono uppercase tracking-[0.35em] text-white/40 mb-4">Community & Social</p>
             <div className="flex flex-wrap gap-4">
@@ -121,10 +121,10 @@ export function PricingFooter() {
         {/* Copyright */}
         <div className="footer-copyright flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
           <p className="text-[9px] font-mono uppercase tracking-[0.25em] text-white/30">
-            © {new Date().getFullYear()} Zain Ali Mughal — All rights reserved.
+            © {new Date().getFullYear()} Muhammad Hamza Ameer — All rights reserved.
           </p>
           <p className="text-[9px] font-mono uppercase tracking-[0.25em] text-white/30">
-            Mughal.Dev — AI Orchestration Community
+            Energy Engineering Researcher — UET Peshawar
           </p>
         </div>
       </div>

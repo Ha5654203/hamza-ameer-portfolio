@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://mughal.dev/sitemap.xml',
+    sitemap: 'https://zain-mughal-brown.vercel.app/sitemap.xml',
   };
 }

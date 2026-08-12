@@ -2,7 +2,7 @@
     "nav": {
         "home": "Ana Sayfa",
         "about": "Hakkımda",
-        "stack": "Teknolojiler",
+        "stack": "Skills & Tools",
         "projects": "Projeler",
         "roadmap": "Yol Haritası",
         "contact": "İletişim",
@@ -10,7 +10,7 @@
     },
     "title": {
         "about": "Hakkımda",
-        "stack": "Teknolojiler",
+        "stack": "Skills & Tools",
         "projects": "Projeler",
         "roadmap": "Yol Haritası",
         "contact": "İletişim"

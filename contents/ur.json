@@ -1,179 +1,72 @@
 {
     "about": {
-        "intro": "میں ایک *فل اسٹیک ویب ڈیولپر* ہوں جو شروع سے آخر تک **پروڈکشن کے لیے تیار** ویب سائٹس، ویب ایپلیکیشنز، اور ڈیولپر ٹولز بناتا ہوں۔",
-        "description": "**5 سال** کے عملی تجربے کے ساتھ، میں پورے اسٹیک پر کام کرتا ہوں — فرنٹ اینڈ (React, Next.js, GSAP, Three.js) سے لے کر مضبوط بیک اینڈ (Node.js/Express)، ڈیٹا بیسز، اور سرور لیس فنکشنز تک۔ میں *mughal.dev* کا بانی ہوں اور متعدد **شائع شدہ npm پیکجز**، CLI ٹولز، اور براؤزر ایکسٹینشنز کا تخلیق کار ہوں۔",
-        "full": "اسلام علیکم، میں **زین علی مغل** ہوں — گجرات، پنجاب، پاکستان سے ایک فل اسٹیک ویب ڈیولپر جس کے پاس پروڈکشن کے لیے تیار ویب سائٹس، ویب ایپلیکیشنز، اور ڈیولپر ٹولز کو شروع سے آخر تک بنانے کا **5 سال** کا عملی تجربہ ہے۔\n\nمیں پورے اسٹیک پر مہارت رکھتا ہوں — فرنٹ اینڈ (جہاں میں *React*, *Next.js*, *GSAP*, اور *Three.js* کے ساتھ شاندار اینیمیشنز پر مبنی انٹرفیس بناتا ہوں) سے لے کر بیک اینڈ (مضبوط **Node.js/Express** سرورز، ڈیٹا بیسز اور سرور لیس فنکشنز) تک۔\n\nمیں *mughal.dev* (ایک بڑھتی ہوئی ڈیولپر کمیونٹی) کا بانی ہوں، اور میں نے متعدد **شائع شدہ npm پیکجز**، کمانڈ لائن (CLI) ٹولز، براؤزر ایکسٹینشنز، اور Electron ڈیسک ٹاپ ایپلی کیشنز بنائی ہیں۔\n\nمیری کچھ اہم پروڈکٹس: **e-git-zain** (ایک npm CLI ٹول جو Git/GitHub کے پورے کام کو خودکار بناتا ہے)، **Zest** (سسٹم کو خودکار بنانے کے لیے ایک کراس پلیٹ فارم Electron.js ڈیسک ٹاپ ایپ)، اور **StackRay** (ایک Chrome ایکسٹینشن جو ویب سائٹ کی ٹیکنالوجیز، SEO اور رسائی کے مسائل کا پتہ لگاتی ہے)۔\n\nمجھے **صاف ستھری آرکیٹیکچر**، **بہترین ڈیولپر تجربے (DX)**، اور ایسے سسٹمز بنانے کا جنون ہے جو تیز رفتار، محفوظ، اور بڑے پیمانے پر چلنے کے قابل ہوں۔"
+        "intro": "میں ایک *انڈرگریجویٹ انرجی انجینئر* ہوں جو **پائیدار فضلہ سے توانائی کے نظام**، بائیوگیس ٹیکنالوجی اور توانائی کی کارکردگی کے حل میں مہارت رکھتا ہوں۔",
+        "description": "پائیدار فضلہ سے توانائی کے نظام، بائیوگیس ٹیکنالوجی اور توانائی کی کارکردگی کے حل میں مہارت رکھنے والے انڈرگریجویٹ انرجی انجینئر۔",
+        "full": "السلام علیکم، میں **محمد حمزہ امیر** ہوں — چشمہ بیراج، میانوالی، پاکستان سے تعلق رکھنے والا انڈرگریجویٹ انرجی انجینئر جو **یو ای ٹی پشاور** میں 2022 سے 2026 تک زیرِ تعلیم ہے۔\n\nمیں *پائیدار فضلہ سے توانائی کے نظام*، *بائیوگیس ٹیکنالوجی* اور *توانائی کی کارکردگی کے حل* میں مہارت رکھتا ہوں۔\n\nمیں نے **GreenWend Energy Pvt Ltd** (جون 2024 – ستمبر 2024، پشاور) میں انرجی انجینئرنگ ریسرچر کے طور پر انٹرن شپ مکمل کی۔\n\nمیرا فائنل ایئر پروجیکٹ — **انٹیگریٹڈ ویسٹ ویلوریزیشن سسٹم** — 2026 میں USPCAS-E، UET پشاور کی جانب سے *بہترین ریسرچ FYP ایوارڈ* حاصل کیا۔"
     },
     "manifesto": [
-        "RADICAL TRANSPARENCY",
-        "INTENTIONAL MINIMALISM",
-        "ARCHITECTURAL INTEGRITY",
-        "FIRST PRINCIPLES THINKING",
-        "PERFORMANCE WITHOUT COMPROMISE",
-        "SCALABLE VISION"
+        "SUSTAINABLE WASTE-TO-ENERGY",
+        "BIOGAS & HYDROGEN INNOVATION",
+        "ENERGY CONSERVATION & EFFICIENCY",
+        "ALUMINUM WASTE VALORIZATION",
+        "CLEAN ENERGY INNOVATION",
+        "BEST RESEARCH FYP 2026"
     ],
     "projects": [
         {
             "id": "1",
-            "title": "Ultimate Empire",
-            "category": "کورس ویب سائٹ",
-            "year": "2025",
-            "description": "Ultimate Empire ایک ویب ایپلیکیشن ہے جو صارفین کو 'سوشل میڈیا پر آرگینک طریقے سے کیسے بڑھیں' کورس میں داخلہ لینے کی اجازت دیتی ہے۔ کورس صارفین کو اپنے سوشل میڈیا کے اثر کو قدرتی اور مؤثر طریقے سے بڑھانے میں مدد فراہم کرنے کے لیے ڈیزائن کیا گیا ہے۔",
-            "image": "/projects/Project1.PNG",
-            "demo": "https://www.ultimate-empire.online/",
+            "title": "بائیوگیس بائیو ڈائجسٹرا سسٹم",
+            "category": "بائیو انرجی سسٹم",
+            "year": "2026",
+            "description": "زراعت کے نامیاتی فضلے کی پروسیسنگ، اعلیٰ کوالٹی میتھین گیس کی تیاری اور نامیاتی کھاد کی بحالی کے لیے ڈیزائن کیا گیا این ایروبک ڈائجسٹر چیمبر۔",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM.jpeg",
             "stack": [
-                "React",
-                "GSAP",
-                "Lenis"
+                "Anaerobik Digestion",
+                "Organic Waste",
+                "Methane Capture",
+                "Biogas"
             ]
         },
         {
             "id": "2",
-            "title": "Mughal.Dev Portfolio",
-            "category": "تخلیقی پورٹ فولیو",
-            "year": "2025",
-            "description": "ایک ویب ڈیولپر کے لیے تخلیقی پورٹ فولیو ویب سائٹ جو ان کی مہارتوں، پروجیکٹس، اینیمیشنز، اور براہ راست رابطے کے فارمز کو ظاہر کرتی ہے۔",
-            "image": "/projects/project2.PNG",
-            "demo": "https://mughal-dev-web-portfolio.vercel.app/",
+            "title": "ایلگی فوٹو بائیوریکٹرا لوپ",
+            "category": "فوٹو بائیولوجیکل ریکٹرا",
+            "year": "2026",
+            "description": "مائیکرو ایلگی کی کاشت اور کاربن ڈائی آکسائیڈ کو جذب کرنے کے لیے مخصوص ایل ای ڈی فوٹو پیریڈز کے ساتھ خودکار فوٹو بائیولوجیکل ریکٹرا۔",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (1).jpeg",
             "stack": [
-                "React",
-                "GSAP",
-                "Lenis",
-                "Three.js"
+                "Photobioreactor",
+                "Algae Cultivation",
+                "Carbon Capture",
+                "SolidWorks"
             ]
         },
         {
             "id": "3",
-            "title": "BEAUTY STUDIO by Aqsa",
-            "category": "بیوٹی سیلون ویب سائٹ",
-            "year": "2024",
-            "description": "ایک جدید بیوٹی اسٹوڈیو ویب سائٹ جو ریسپونسیو ڈیزائن، ہموار اینیمیشنز، اور ایک صاف، پیشہ ورانہ شکل کے ساتھ بنائی گئی ہے۔",
-            "image": "/projects/project3.PNG",
-            "demo": "https://beauty-studio-pro.vercel.app/",
+            "title": "ایلگی لپڈز بائیو ڈیزل ایکسٹریکٹر",
+            "category": "کیمیکل ریفائننگ لوپ",
+            "year": "2026",
+            "description": "مائیکرو ایلگی بائیو ماس سے بہترین کوالٹی کا کلین برننگ بائیو ڈیزل ایندھن تیار کرنے کا ٹرانس ایسٹریفکیشن ریفائننگ پروسیس۔",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (2).jpeg",
             "stack": [
-                "Vue 3",
-                "Anime.js",
-                "Canvas"
+                "Transesterification",
+                "Biodiesel Refining",
+                "Biomass Conversion",
+                "ASTM Testing"
             ]
         },
         {
             "id": "4",
-            "title": "Alex Morgan Portfolio",
-            "category": "فری لانسر پورٹ فولیو",
-            "year": "2024",
-            "description": "ایلکس مورگن کے لیے ڈیجیٹل فری لانسر پورٹ فولیو ویب سائٹ، جو ان کے ڈیزائن، متحرک منصوبوں، اور رابطے کے ذرائع کو پیش کرتی ہے۔",
-            "image": "/projects/project4.PNG",
-            "demo": "https://alex-m-orgon-portfolio-reacts-ts-7g.vercel.app/",
-            "stack": [
-                "React",
-                "Anime.js",
-                "GSAP",
-                "Lenis",
-                "Three.js",
-                "TypeScript"
-            ]
-        },
-        {
-            "id": "5",
-            "title": "Mughal Dev Bento Portfolio",
-            "category": "بینٹو پورٹ فولیو",
-            "year": "2024",
-            "description": "ایک انٹرایکٹو ون پیج ذاتی پورٹ فولیو ویب سائٹ جو ماڈیولر بینٹو گرڈ لے آؤٹ میں ڈیزائن کی گئی ہے، جو اہم مہارتوں اور منصوبوں کو ظاہر کرتی ہے۔",
-            "image": "/projects/Project5.PNG",
-            "demo": "https://ui-ux-portfolio-rho.vercel.app/",
-            "stack": [
-                "React",
-                "Anime.js",
-                "GSAP",
-                "Lenis"
-            ]
-        },
-        {
-            "id": "6",
-            "title": "Chuzi Wisher",
-            "category": "جنریٹر ٹول",
-            "year": "2024",
-            "description": "ایک خوبصورت اور انٹرایکٹو ڈیجیٹل سالگرہ کارڈ جنریٹر ٹول، جو اپنے پیاروں کے لیے منفرد سالگرہ کے تہنیتی کارڈز بنانے اور شیئر کرنے کے لیے ڈیزائن کیا گیا ہے۔",
-            "image": "/projects/project6.PNG",
-            "demo": "https://chuzi-wisher.vercel.app/",
-            "stack": [
-                "JavaScript",
-                "GSAP",
-                "Lenis"
-            ]
-        },
-        {
-            "id": "7",
-            "title": "Bukhari Designers",
-            "category": "ایجنسی ویب سائٹ",
-            "year": "2025",
-            "description": "بخاری ڈیزائنرز کے لیے آفیشل ویب سائٹ، جو دنیا بھر کے کلائنٹس کو اعلیٰ معیار کے گرافک اور UI/UX ڈیزائن خدمات فراہم کرتی ہے۔",
-            "image": "/projects/project7.PNG",
-            "demo": "https://www.bukharidesigns.com/",
-            "stack": [
-                "JavaScript",
-                "GSAP",
-                "Lenis",
-                "React TS"
-            ]
-        },
-        {
-            "id": "8",
-            "title": "StackRay",
-            "category": "کروم ایکسٹینشن",
+            "title": "ایلومینیم ویسٹ ہائیڈروجن ریکٹرا",
+            "category": "گیس سنتھیسس ریکٹرا",
             "year": "2026",
-            "description": "اسٹیک رے ایک ویب سائٹ اینالائزر ایکسٹینشن ہے جو مکمل طور پر آپ کے براؤزر کے سائیڈ پینل میں چلتی ہے۔ یہ Ctrl+Shift+Y شارٹ کٹ کے ذریعے فوری فعال ہو کر اہم ڈیزائن اور کارکردگی کی معلومات پیش کرتی ہے۔",
-            "image": "/projects/stackray.png",
-            "repo": "https://github.com/usernamezain/Stack-Ray",
+            "description": "ایلومینیم فضلے سے ہائیڈروجن گیس تیار کرنے کا کیٹالسٹ واٹر پروسیس ریکٹرا۔ USPCAS-E، UET پشاور کی جانب سے بہترین ریسرچ FYP ایوارڈ یافتہ۔",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.54 PM.jpeg",
             "stack": [
-                "TypeScript",
-                "Chrome Extension",
-                "AI",
-                "TailwindCSS"
-            ]
-        },
-        {
-            "id": "9",
-            "title": "Nancy Bot",
-            "category": "واٹس ایپ پلیٹ فارم",
-            "year": "2026",
-            "description": "نوڈ اور بیلیز پر مبنی ایک اعلیٰ کارکردگی والا، ملٹی ٹیننٹ واٹس ایپ بوٹ سسٹم۔ اس میں خود کار طریقے سے کام بحال کرنے، مینوئل پینل اور فائل مینیجر کی سہولت دستیاب ہے۔",
-            "image": "/projects/nancy-bot.png",
-            "stack": [
-                "Node.js",
-                "Sequelize",
-                "SQLite",
-                "Docker",
-                "PM2"
-            ]
-        },
-        {
-            "id": "10",
-            "title": "Zest",
-            "category": "ڈیسک ٹاپ ایپ",
-            "year": "2026",
-            "description": "زیسٹ آپ کے کی بورڈ کو آپ کے کمپیوٹر کے لیے براہ راست کمانڈ انٹرفیس میں تبدیل کر دیتی ہے۔ کسی بھی ایپ کو لانچ کرنے یا سکرپٹس چلانے کے لیے 100٪ لوکل اور پرائیویٹ طریقے سے 2 بٹنوں کا شارٹ کٹ سیٹ کریں۔",
-            "image": "/projects/zest.png",
-            "demo": "https://zest-soon.vercel.app/",
-            "stack": [
-                "Electron",
-                "JavaScript",
-                "Node.js",
-                "CSS"
-            ]
-        },
-        {
-            "id": "11",
-            "title": "Ayesha Portfolio",
-            "category": "ورڈپریس پورٹ فولیو",
-            "year": "2025",
-            "description": "ورڈپریس ڈیولپر عائشہ کے لیے ایک پورٹ فولیو ویب سائٹ، جو Lovable AI سے بنائی گئی ہے، جو ان کے ڈیزائنز، کسٹم تھیمز اور پیشہ ورانہ کامیابیوں کو ظاہر کرتی ہے۔",
-            "image": "/projects/ayesha-portfolio.png",
-            "demo": "https://ayeshoo-chuzi.vercel.app/",
-            "stack": [
-                "Lovable",
-                "React",
-                "TailwindCSS"
+                "Hydrogen Synthesis",
+                "Gas Reactor",
+                "Waste-to-Energy",
+                "USPCAS-E Winner"
             ]
         }
     ],

@@ -1,248 +1,82 @@
 {
     "contact": {
-        "location": "Gujrat, Punjab, Pakistan",
-        "email": "devmughal8@gmail.com",
-        "phone": "+92 312 4030056"
+        "location": "Chashma Barrage, Mianwali, Pakistan",
+        "email": "ha5654203@gmail.com",
+        "phone": "(+92) 3012411381"
     },
     "social": [
         {
-            "label": "GitHub",
-            "href": "https://github.com/usernamezain"
-        },
-        {
             "label": "LinkedIn",
-            "href": "https://linkedin.com/in/zainali-mughal"
+            "href": "https://www.linkedin.com/in/hamza-ameer-519318381?utm_source=share_via&utm_content=profile&utm_medium=member_android"
         },
         {
-            "label": "Skool",
-            "href": "https://www.skool.com/@zain-ali-2909"
+            "label": "WhatsApp",
+            "href": "https://wa.me/923012411381"
+        },
+        {
+            "label": "Email",
+            "href": "mailto:ha5654203@gmail.com"
         }
     ],
     "stack": {
-        "frontend": [
+        "cad_simulation": [
             {
-                "name": "React",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+                "name": "SolidWorks",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/dassaultsystemes.svg",
                 "featured": true
             },
             {
-                "name": "Next.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg",
+                "name": "AutoCAD",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/autodesk.svg",
                 "featured": true
             },
             {
-                "name": "TypeScript",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
-            },
-            {
-                "name": "JavaScript",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-            },
-            {
-                "name": "HTML5",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-            },
-            {
-                "name": "CSS3",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-            },
-            {
-                "name": "Tailwind CSS",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+                "name": "MATLAB",
+                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg",
                 "featured": true
             },
             {
-                "name": "Bootstrap",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
-            },
-            {
-                "name": "GSAP",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/greensock.svg"
-            },
-            {
-                "name": "Three.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg"
-            },
-            {
-                "name": "React Three Fiber",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-            },
-            {
-                "name": "Anime.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-            },
-            {
-                "name": "Framer Motion",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/framer.svg"
-            },
-            {
-                "name": "Vite",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg"
+                "name": "Helioscope",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/solaredge.svg"
             }
         ],
-        "backend": [
+        "bioenergy_engineering": [
             {
-                "name": "Node.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
-            },
-            {
-                "name": "Express.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
-            },
-            {
-                "name": "Mongoose",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
-            },
-            {
-                "name": "Prisma",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"
-            },
-            {
-                "name": "EJS",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-            }
-        ],
-        "database": [
-            {
-                "name": "MySQL",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+                "name": "Bio-digester Design",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/leaf.svg",
                 "featured": true
             },
             {
-                "name": "MongoDB",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+                "name": "Photo-Bioreactor Loop",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/sun.svg",
+                "featured": true
             },
             {
-                "name": "Supabase",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
+                "name": "Biodiesel Transesterification",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/fire.svg"
             },
             {
-                "name": "Firebase",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"
-            },
-            {
-                "name": "Prisma",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"
-            },
-            {
-                "name": "Neon",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/neon.svg"
+                "name": "Hydrogen Catalysis Reactor",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/atom.svg"
             }
         ],
-        "tools": [
+        "audit_management": [
             {
-                "name": "Git",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                "name": "Commercial Energy Audit",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/gauge.svg",
+                "featured": true
             },
             {
-                "name": "GitHub",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                "name": "Load Calculation",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/activity.svg"
             },
             {
-                "name": "VS Code",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                "name": "Energy Conservation",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/power.svg"
             },
             {
-                "name": "Vercel",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/vercel.svg"
-            },
-            {
-                "name": "Tauri",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/tauri.svg"
-            }
-        ],
-        "design": [
-            {
-                "name": "Figma",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
-            },
-            {
-                "name": "Spline 3D",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg"
-            },
-            {
-                "name": "Universio",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/hubspot.svg"
-            },
-            {
-                "name": "Uilora",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/sketch.svg"
-            }
-        ],
-        "devTooling": [
-            {
-                "name": "Electron.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg"
-            },
-            {
-                "name": "Discord.js",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/discordjs/discordjs-original.svg"
-            }
-        ],
-        "ai": [
-            {
-                "name": "Cursor AI",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/codeberg.svg"
-            },
-            {
-                "name": "Lovable",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/huggingface.svg"
-            },
-            {
-                "name": "Antigravity IDE",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/antdesign.svg"
-            },
-            {
-                "name": "Kiro AI",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/probot.svg"
-            },
-            {
-                "name": "Trae AI",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/huggingface.svg"
-            },
-            {
-                "name": "ChatGPT",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/openai.svg"
-            },
-            {
-                "name": "Claude",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/anthropic.svg"
-            },
-            {
-                "name": "Gemini",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/googlegemini.svg"
-            },
-            {
-                "name": "v0.dev",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/vercel.svg"
-            },
-            {
-                "name": "Bolt.new",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg"
-            },
-            {
-                "name": "Replit Agent",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/replit.svg"
-            },
-            {
-                "name": "Copilot",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/githubcopilot.svg"
-            },
-            {
-                "name": "Phind",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/codecademy.svg"
-            },
-            {
-                "name": "Grok",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/x.svg"
-            },
-            {
-                "name": "Devin",
-                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/probot.svg"
-            },
-            {
-                "name": "Windsurf",
-                "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                "name": "Solar PV Grid Design",
+                "icon": "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/sun.svg"
             }
         ]
     }

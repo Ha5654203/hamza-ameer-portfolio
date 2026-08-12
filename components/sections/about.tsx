@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowRight } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, Download } from "lucide-react";
 import { BlurReveal } from "@/components/effects/blur-reveal";
 import { useLanguage } from "@/providers/language-provider";
 import { useState } from "react";
@@ -41,9 +42,7 @@ export default function About() {
                     </div>
 
                     <div className="xl:w-3/4 flex flex-col gap-24">
-
                         <div className="space-y-12">
-
                             <BlurReveal>
                                 <h3 className="text-3xl md:text-5xl lg:text-6xl font-light leading-[1.1]">
                                     {content.about.intro}
@@ -71,9 +70,7 @@ export default function About() {
                                     <AboutModal open={isOpen} onOpenChange={setIsOpen} />
                                 </>
                             </BlurReveal>
-
                         </div>
-
                     </div>
                 </div>
             </div>

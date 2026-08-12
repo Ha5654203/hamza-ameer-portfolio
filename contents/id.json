@@ -1,179 +1,72 @@
 {
     "about": {
-        "intro": "Saya seorang *Full-Stack Web Developer* yang membangun situs web, aplikasi, dan alat pengembang **siap produksi** secara *end-to-end*.",
-        "description": "Dengan **5 tahun** pengalaman praktis, saya bekerja di seluruh bagian teknologi — mulai dari *frontend yang dipoles dan digerakkan oleh animasi* hingga backend **Node.js/Express** yang tangguh, database SQL/NoSQL, dan fungsi serverless. Pendiri *mughal.dev* dan pencipta beberapa **paket npm yang diterbitkan**, alat CLI, dan ekstensi browser.",
-        "full": "Halo, saya **Zain Ali Mughal** — seorang Full-Stack Web Developer dari Gujrat, Punjab, Pakistan dengan **5 tahun** pengalaman praktis membangun situs web, aplikasi web, dan alat pengembang siap produksi dari ujung ke ujung.\n\nSaya merasa nyaman di seluruh tumpukan teknologi — mulai dari *frontend yang digerakkan oleh animasi* menggunakan *React*, *Next.js*, *GSAP*, dan *Three.js*, hingga backend **Node.js/Express** yang kuat, database SQL/NoSQL, dan fungsi serverless.\n\nSaya adalah pendiri *mughal.dev*, sebuah komunitas pengembang yang sedang berkembang, dan pencipta beberapa **paket npm yang dipublikasikan**, alat CLI, ekstensi browser, dan aplikasi desktop Electron.\n\nBeberapa hal yang telah saya luncurkan: **e-git-zain** (alat npm CLI yang mengotomatiskan seluruh alur kerja Git/GitHub), **Zest** (aplikasi desktop Electron.js lintas platform untuk otomatisasi sistem), dan **StackRay** (ekstensi Chrome yang mendeteksi tumpukan teknologi situs web, kata kunci SEO, dan masalah aksesibilitas).\n\nSaya sangat peduli dengan **arsitektur yang bersih**, **pengalaman pengembang (DX)**, dan membangun sistem yang cepat, mudah diakses, dan dapat dipelihara dalam skala besar."
+        "intro": "I'm an *Undergraduate Energy Engineer* specializing in **sustainable waste-to-energy systems**, biogas technology, and energy efficiency solutions.",
+        "description": "Undergraduate Energy Engineer specializing in sustainable waste-to-energy systems, biogas technology, and energy efficiency solutions.",
+        "full": "Hi, I'm **Muhammad Hamza Ameer** — an Undergraduate Energy Engineer from Chashma Barrage, Mianwali, Pakistan, currently studying at **UET Peshawar** (2022–2026).\n\nI specialize in *sustainable waste-to-energy systems*, *biogas technology*, and *energy efficiency solutions*. My work focuses on converting organic waste and aluminum scrap into clean, sustainable energy resources.\n\nI have hands-on experience from my internship at **GreenWend Energy Pvt Ltd** (Jun 2024 – Sep 2024, Peshawar), where I served as an Energy Engineering Researcher.\n\nMy Final Year Project — the **Integrated Waste Valorization System** — was awarded *Best Research FYP* by the US-Pakistan Centre for Advanced Studies in Energy (USPCAS-E), UET Peshawar in 2026. The system integrates a Bio-Digester, Photo-Bio Reactor, Bio-Diesel Extraction unit, and Hydrogen Reactor to produce multi-fuel clean energy from organic and aluminum waste.\n\nI care deeply about **energy conservation**, **clean energy innovation**, and building solutions that are sustainable, efficient, and impactful at scale."
     },
     "manifesto": [
-        "RADICAL TRANSPARENCY",
-        "INTENTIONAL MINIMALISM",
-        "ARCHITECTURAL INTEGRITY",
-        "FIRST PRINCIPLES THINKING",
-        "PERFORMANCE WITHOUT COMPROMISE",
-        "SCALABLE VISION"
+        "SUSTAINABLE WASTE-TO-ENERGY",
+        "BIOGAS & HYDROGEN INNOVATION",
+        "ENERGY CONSERVATION & EFFICIENCY",
+        "ALUMINUM WASTE VALORIZATION",
+        "CLEAN ENERGY INNOVATION",
+        "BEST RESEARCH FYP 2026"
     ],
     "projects": [
         {
             "id": "1",
-            "title": "Ultimate Empire",
-            "category": "Situs Web Kursus",
-            "year": "2025",
-            "description": "Ultimate Empire adalah aplikasi web yang memungkinkan pengguna untuk mendaftar dalam kursus 'Cara tumbuh secara organik di media sosial'. Kursus ini dirancang untuk membantu pengguna belajar cara mengembangkan kehadiran media sosial mereka secara organik dan efektif.",
-            "image": "/projects/Project1.PNG",
-            "demo": "https://www.ultimate-empire.online/",
+            "title": "Biogas Bio-digester System",
+            "category": "Bioenergy System",
+            "year": "2026",
+            "description": "Anaerobic digester chamber designed for agricultural organic waste stabilization, high-purity methane capture, and organic bio-fertilizer recovery.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM.jpeg",
             "stack": [
-                "React",
-                "GSAP",
-                "Lenis"
+                "Anaerobic Digestion",
+                "Organic Waste",
+                "Methane Capture",
+                "Biogas"
             ]
         },
         {
             "id": "2",
-            "title": "Mughal.Dev Portfolio",
-            "category": "Portofolio Kreatif",
-            "year": "2025",
-            "description": "Situs web portofolio pengembang kreatif yang menampilkan keterampilan profesional, proyek visual, animasi interaktif, dan formulir kontak langsung.",
-            "image": "/projects/project2.PNG",
-            "demo": "https://mughal-dev-web-portfolio.vercel.app/",
+            "title": "Algae Photo-Bioreactor Loop",
+            "category": "Photobiological Reactor",
+            "year": "2026",
+            "description": "Automated tubular photobiological reactor with specialized LED photoperiods to maximize microalgae cultivation and carbon sequestration.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (1).jpeg",
             "stack": [
-                "React",
-                "GSAP",
-                "Lenis",
-                "Three.js"
+                "Photobioreactor",
+                "Algae Cultivation",
+                "Carbon Capture",
+                "SolidWorks"
             ]
         },
         {
             "id": "3",
-            "title": "BEAUTY STUDIO by Aqsa",
-            "category": "Situs Web Salon Kecantikan",
-            "year": "2024",
-            "description": "Situs web studio kecantikan modern dengan tata letak yang sepenuhnya responsif, animasi masuk yang halus, dan penampilan profesional kelas atas yang bersih.",
-            "image": "/projects/project3.PNG",
-            "demo": "https://beauty-studio-pro.vercel.app/",
+            "title": "Algae Lipids Biodiesel Extractor",
+            "category": "Chemical Refining Loop",
+            "year": "2026",
+            "description": "Transesterification refining loop converting raw microalgae biomass lipids into clean-burning ASTM-grade biodiesel fuel.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (2).jpeg",
             "stack": [
-                "Vue 3",
-                "Anime.js",
-                "Canvas"
+                "Transesterification",
+                "Biodiesel Refining",
+                "Biomass Conversion",
+                "ASTM Testing"
             ]
         },
         {
             "id": "4",
-            "title": "Alex Morgan Portfolio",
-            "category": "Portofolio Freelancer",
-            "year": "2024",
-            "description": "Situs web portofolio freelancer digital berkinerja tinggi yang dibangun untuk Alex Morgan, menampilkan aset desain canggih, proyek dinamis, dan saluran kontak.",
-            "image": "/projects/project4.PNG",
-            "demo": "https://alex-m-orgon-portfolio-reacts-ts-7g.vercel.app/",
-            "stack": [
-                "React",
-                "Anime.js",
-                "GSAP",
-                "Lenis",
-                "Three.js",
-                "TypeScript"
-            ]
-        },
-        {
-            "id": "5",
-            "title": "Mughal Dev Bento Portfolio",
-            "category": "Portofolio Bento Grid",
-            "year": "2024",
-            "description": "Situs web portofolio pribadi satu halaman yang interaktif yang dirancang dalam tata letak Bento Grid modular, merinci keahlian utama, proyek yang dikuratori, dan sosial.",
-            "image": "/projects/Project5.PNG",
-            "demo": "https://ui-ux-portfolio-rho.vercel.app/",
-            "stack": [
-                "React",
-                "Anime.js",
-                "GSAP",
-                "Lenis"
-            ]
-        },
-        {
-            "id": "6",
-            "title": "Chuzi Wisher",
-            "category": "Alat Pembuat",
-            "year": "2024",
-            "description": "Alat pembuat kartu ulang tahun digital interaktif yang elegan, dirancang untuk membuat dan membagikan kartu ucapan ulang tahun unik dengan mudah kepada orang-orang terkasih.",
-            "image": "/projects/project6.PNG",
-            "demo": "https://chuzi-wisher.vercel.app/",
-            "stack": [
-                "JavaScript",
-                "GSAP",
-                "Lenis"
-            ]
-        },
-        {
-            "id": "7",
-            "title": "Bukhari Designers",
-            "category": "Situs Web Agensi",
-            "year": "2025",
-            "description": "Situs web agensi resmi untuk Bukhari Designers, studio desain grafis & UI/UX berkualitas tinggi yang melayani klien secara global.",
-            "image": "/projects/project7.PNG",
-            "demo": "https://www.bukharidesigns.com/",
-            "stack": [
-                "JavaScript",
-                "GSAP",
-                "Lenis",
-                "React TS"
-            ]
-        },
-        {
-            "id": "8",
-            "title": "StackRay",
-            "category": "Ekstensi Chrome",
+            "title": "Aluminum-Waste Hydrogen Reactor",
+            "category": "Gas Synthesis Reactor",
             "year": "2026",
-            "description": "StackRay adalah ekstensi pembuat profil situs sisi klien yang sepenuhnya berada di panel samping browser Anda. Ini memicu secara instan melalui Ctrl+Shift+Y untuk menampilkan spesifikasi utama dalam umpan retro.",
-            "image": "/projects/stackray.png",
-            "repo": "https://github.com/usernamezain/Stack-Ray",
+            "description": "Catalytic aluminum-water gas synthesis reactor producing high-yield hydrogen gas on-demand from scrap aluminum waste. Awarded Best Research FYP by USPCAS-E, UET Peshawar.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.54 PM.jpeg",
             "stack": [
-                "TypeScript",
-                "Chrome Extension",
-                "AI",
-                "TailwindCSS"
-            ]
-        },
-        {
-            "id": "9",
-            "title": "Nancy Bot",
-            "category": "Platform WhatsApp",
-            "year": "2026",
-            "description": "Nancy Bot adalah orkestrator bot WhatsApp multi-tenant berkinerja tinggi. Ini menampilkan pemulihan proses self-healing melalui PM2, arsitektur plugin modular yang dapat diperluas, dan perintah Chat-Ops interaktif bawaan.",
-            "image": "/projects/nancy-bot.png",
-            "stack": [
-                "Node.js",
-                "Sequelize",
-                "SQLite",
-                "Docker",
-                "PM2"
-            ]
-        },
-        {
-            "id": "10",
-            "title": "Zest",
-            "category": "Aplikasi Desktop",
-            "year": "2026",
-            "description": "Zest mengubah keyboard Anda menjadi antarmuka perintah langsung untuk seluruh mesin Anda. Tetapkan kombo 2 tombol apa pun untuk meluncurkan aplikasi, menjalankan skrip shell kompleks, atau mengetik otomatis cuplikan teks secara lokal.",
-            "image": "/projects/zest.png",
-            "demo": "https://zest-soon.vercel.app/",
-            "stack": [
-                "Electron",
-                "JavaScript",
-                "Node.js",
-                "CSS"
-            ]
-        },
-        {
-            "id": "11",
-            "title": "Ayesha Portfolio",
-            "category": "Portofolio Pengembang WordPress",
-            "year": "2025",
-            "description": "Situs web portofolio untuk pengembang WordPress bernama Ayesha, dibangun dengan Lovable AI, menampilkan proyek desain, struktur tema kustom, dan pencapaian profesionalnya.",
-            "image": "/projects/ayesha-portfolio.png",
-            "demo": "https://ayeshoo-chuzi.vercel.app/",
-            "stack": [
-                "Lovable",
-                "React",
-                "TailwindCSS"
+                "Hydrogen Synthesis",
+                "Gas Reactor",
+                "Waste-to-Energy",
+                "USPCAS-E Winner"
             ]
         }
     ],
@@ -181,45 +74,41 @@
         {
             "id": "01",
             "year": "2022",
-            "description": "Saya diperkenalkan pada pengembangan perangkat lunak di sekolah menengah melalui kelas pemrograman berorientasi objek menggunakan C#. Ini membangun fondasi saya dalam logika pemrograman dan prinsip-prinsip pemecahan masalah.",
+            "description": "Enrolled at **UET Peshawar** for *Undergraduate Energy Engineering* (2022–2026). Joined as a *Student Member International* of the **Association of Energy Engineers (AEE)**, Georgia. Began foundational coursework in energy systems, thermodynamics, and sustainability.",
             "stack": [
-                "C#"
+                "Energy Systems",
+                "Thermodynamics",
+                "AEE Member"
             ]
         },
         {
             "id": "02",
             "year": "2023",
-            "description": "Saya menyelesaikan stang pengembangan web di mana saya membangun situs web statis dan dinamis menggunakan HTML, CSS, ASP.NET, dan MySQL. Saya memperkuat keterampilan pengembangan UI dan integrasi database saya di seluruh proyek produksi nyata.",
+            "description": "Attended the **5th International Conference on Sustainable Energy Technologies (ICSET)** organized by *USPCAS-E, UET Peshawar*. Deepened expertise in *sustainable energy technologies*, renewable systems, and engineering research methodologies.",
             "stack": [
-                "HTML",
-                "CSS",
-                "ASP.NET",
-                "MySQL"
+                "ICSET 2023",
+                "Sustainable Energy",
+                "Research"
             ]
         },
         {
             "id": "03",
-            "year": "2025",
-            "description": "Saya beralih ke pengembangan full-stack modern, membangun situs web dan aplikasi untuk klien lepas menggunakan React, Node.js, Tailwind CSS, dan MongoDB. Saya memberikan antarmuka responsif yang digerakkan oleh animasi dengan GSAP dan Three.js, yang berfokus pada kinerja dan UI/UX bersih.",
+            "year": "2024",
+            "description": "Completed an internship as an **Energy Engineering Researcher** at *GreenWend Energy Pvt Ltd* (Jun–Sep 2024, Peshawar, On-site). Attended the **National Conference on Biogas Technologies** organized by *USPCAS-E, UET Peshawar*. Applied skills in energy auditing, load calculation, and biogas technology.",
             "stack": [
-                "React",
-                "Node.js",
-                "TailwindCSS",
-                "MongoDB",
-                "GSAP",
-                "Three.js"
+                "GreenWend Energy",
+                "Biogas",
+                "Energy Audit"
             ]
         },
         {
             "id": "04",
             "year": "2026",
-            "description": "Bekerja sebagai pengembang independen, saya menguasai pengembangan berbantuan AI (memanfaatkan Antigravity IDE, Cursor, Trae AI, Kiro AI, Lovable, ChatGPT, Claude, dan Gemini). Saya memperoleh keahlian mendalam dalam prompt engineering dan cara membuat prompt yang sangat kontekstual untuk membangun alat kompleks seperti e-git-zain (npm CLI), Zest (Electron), StackRay (Chrome extension), dan aplikasi web full-stack dengan Next.js dan Express.js.",
+            "description": "Completed the **Integrated Waste Valorization System** Final Year Project, earning the *Best Research FYP* award from **USPCAS-E, UET Peshawar**. The system integrates a *Bio-Digester*, *Photo-Bio Reactor*, *Bio-Diesel Extraction*, and *Hydrogen Reactor* for clean multi-fuel energy production from waste.",
             "stack": [
-                "Next.js",
-                "Electron.js",
-                "AI Assisted",
-                "Prompt Engineering",
-                "Express.js"
+                "Waste-to-Energy",
+                "Biogas",
+                "Best Research FYP"
             ]
         }
     ]

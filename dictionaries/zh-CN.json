@@ -2,7 +2,7 @@
     "nav": {
         "home": "首页",
         "about": "关于我",
-        "stack": "技术栈",
+        "stack": "Skills & Tools",
         "projects": "项目",
         "roadmap": "路线图",
         "contact": "联系我",
@@ -10,7 +10,7 @@
     },
     "title": {
         "about": "关于我",
-        "stack": "技术栈",
+        "stack": "Skills & Tools",
         "projects": "项目",
         "roadmap": "路线图",
         "contact": "联系我"

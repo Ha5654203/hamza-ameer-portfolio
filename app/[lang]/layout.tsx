@@ -18,43 +18,43 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 const META_DATA: Record<string, { title: string; description: string; ogLocale: string }> = {
   en: {
-    title: "Zain Ali Mughal — Experienced Full-Stack Web Developer",
-    description: "Full-Stack Web Developer with 5 years of experience building production-ready websites, web applications, and developer tools. Founder of mughal.dev.",
+    title: "Muhammad Hamza Ameer — Energy Engineering Researcher",
+    description: "Undergraduate Energy Engineer specializing in sustainable waste-to-energy systems, biogas technology, and energy efficiency solutions. UET Peshawar.",
     ogLocale: "en_US"
   },
   "en-US": {
-    title: "Zain Ali Mughal — Experienced Full-Stack Web Developer",
-    description: "Full-Stack Web Developer with 5 years of experience building production-ready websites, web applications, and developer tools. Founder of mughal.dev.",
+    title: "Muhammad Hamza Ameer — Energy Engineering Researcher",
+    description: "Undergraduate Energy Engineer specializing in sustainable waste-to-energy systems, biogas technology, and energy efficiency solutions. UET Peshawar.",
     ogLocale: "en_US"
   },
   "en-GB": {
-    title: "Zain Ali Mughal — Experienced Full-Stack Web Developer",
-    description: "Full-Stack Web Developer with 5 years of experience building production-ready websites, web applications, and developer tools. Founder of mughal.dev.",
+    title: "Muhammad Hamza Ameer — Energy Engineering Researcher",
+    description: "Undergraduate Energy Engineer specializing in sustainable waste-to-energy systems, biogas technology, and energy efficiency solutions. UET Peshawar.",
     ogLocale: "en_GB"
   },
   tr: {
-    title: "Zain Ali Mughal — Deneyimli Full-Stack Web Geliştirici",
-    description: "Üretim kullanıma hazır web siteleri, uygulamalar ve geliştirici araçları inşa eden 5 yıllık deneyime sahip Full-Stack Web Geliştirici. mughal.dev'in kurucusu.",
+    title: "Muhammad Hamza Ameer — Enerji Mühendisliği Araştırmacısı",
+    description: "Sürdürülebilir atıktan enerjiye sistemler, biyogaz teknolojisi ve enerji verimliliği çözümleri alanında uzmanlaşmış lisans Enerji Mühendisi. UET Peşaver.",
     ogLocale: "tr_TR"
   },
   ja: {
-    title: "Zain Ali Mughal — 実務5年目の経験豊富なフルスタックWeb開発者",
-    description: "本番環境に対応したWebサイト、アプリケーション、開発者ツールを構築する5年間の実務経験を持つフルスタックWeb開発者。mughal.devの創設者兼リードエンジニア。",
+    title: "Muhammad Hamza Ameer — エネルギー工学研究者",
+    description: "持続可能な廃棄物エネルギー変換システム、バイオガス技術、エネルギー効率ソリューションを専門とする学部生エネルギーエンジニア。UETペシャワール。",
     ogLocale: "ja_JP"
   },
   id: {
-    title: "Zain Ali Mughal — Developer Web Full-Stack Berpengalaman",
-    description: "Full-Stack Web Developer dengan 5 tahun pengalaman membangun situs web, aplikasi web, dan alat pengembang siap produksi. Pendiri mughal.dev.",
+    title: "Muhammad Hamza Ameer — Peneliti Teknik Energi",
+    description: "Insinyur Energi sarjana yang berspesialisasi dalam sistem limbah-ke-energi berkelanjutan, teknologi biogas, dan solusi efisiensi energi. UET Peshawar.",
     ogLocale: "id_ID"
   },
   "zh-CN": {
-    title: "Zain Ali Mughal — 资深全栈 Web 软件开发工程师",
-    description: "拥有5年端到端构建生产就绪网站、Web应用程序和开发者工具实操经验的高性能全栈Web软件开发工程师，mughal.dev社区创始人。",
+    title: "Muhammad Hamza Ameer — 能源工程研究员",
+    description: "专注于可持续废物转能源系统、沼气技术和能源效率解决方案的本科能源工程师。UET白沙瓦。",
     ogLocale: "zh_CN"
   },
   ur: {
-    title: "زین علی مغل — تجربہ کار فل اسٹیک ویب سافٹ ویئر ڈیولپر",
-    description: "پروڈکشن کے لیے تیار ویب سائٹس، ویب ایپلی کیشنز، اور ڈیولپر ٹولز بنانے کا 5 سالہ عملی تجربہ رکھنے والے فل اسٹیک ویب سافٹ ویئر ڈیولپر اور mughal.dev کے بانی۔",
+    title: "محمد حمزہ امیر — توانائی انجینئرنگ محقق",
+    description: "پائیدار فضلہ سے توانائی کے نظام، بائیوگیس ٹیکنالوجی اور توانائی کی کارکردگی کے حل میں مہارت رکھنے والے انڈرگریجویٹ توانائی انجینئر۔ یو ای ٹی پشاور۔",
     ogLocale: "ur_PK"
   }
 };
@@ -91,7 +91,7 @@ export async function generateMetadata({
       title: data.title,
       description: data.description,
       url: `https://zain-mughal-brown.vercel.app/${lang}`,
-      siteName: "Zain Ali Mughal Portfolio",
+      siteName: "Muhammad Hamza Ameer Portfolio",
       locale: data.ogLocale,
       type: "website",
       images: [
@@ -99,7 +99,7 @@ export async function generateMetadata({
           url: `https://zain-mughal-brown.vercel.app/image.png`,
           width: 1200,
           height: 630,
-          alt: "Zain Ali Mughal Portfolio Preview",
+          alt: "Muhammad Hamza Ameer Portfolio Preview",
         },
       ],
     },
@@ -147,30 +147,28 @@ export default async function LangLayout({
   const schema = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Zain Ali Mughal",
-    "jobTitle": "Full-Stack Web Developer",
+    "name": "Muhammad Hamza Ameer",
+    "jobTitle": "Energy Engineering Researcher",
     "url": `https://zain-mughal-brown.vercel.app/${lang}`,
     "sameAs": [
-      "https://github.com/usernamezain",
-      "https://linkedin.com/in/zainali-mughal",
-      "https://www.skool.com/@zain-ali-2909"
+      "https://www.linkedin.com/in/hamza-ameer-519318381?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "https://wa.me/923012411381"
     ],
     "knowsAbout": [
-      "React",
-      "Next.js",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "TailwindCSS",
-      "GSAP",
-      "Three.js",
-      "Electron",
-      "Chrome Extensions",
-      "Prompt Engineering"
+      "Energy Audit",
+      "Load Calculation",
+      "Biogas Technology",
+      "Waste-to-Energy Systems",
+      "Energy Conservation",
+      "Energy Efficiency",
+      "Solidworks",
+      "AutoCAD",
+      "MATLAB",
+      "Sustainable Engineering"
     ],
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Gujrat",
+      "addressLocality": "Chashma Barrage, Mianwali",
       "addressRegion": "Punjab",
       "addressCountry": "Pakistan"
     }

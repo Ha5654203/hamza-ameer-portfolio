@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import Image from "next/image";
 
 export function Preloader() {
     const [isLoading, setIsLoading] = useState(true);
@@ -83,15 +82,24 @@ export function Preloader() {
 
                             <div className="absolute inset-3 rounded-full border border-border/50 bg-secondary/5 backdrop-blur-md" />
 
-                            <Image
-                                src="/logo.png"
-                                alt="Zain Ali Mughal Logo"
-                                width={56}
-                                height={56}
-                                className="object-contain z-10"
-                                priority
-                            />
+                            <div className="relative z-10 flex items-center justify-center w-14 h-14 rounded-full bg-foreground text-background font-black text-lg shadow-2xl tracking-tighter ring-4 ring-foreground/20">
+                                HA
+                            </div>
                         </div>
+
+                        <motion.div
+                            initial={{ opacity: 0, y: 10 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ delay: 0.15, duration: 0.5 }}
+                            className="flex flex-col items-center gap-1.5 text-center"
+                        >
+                            <span className="text-sm font-extrabold uppercase tracking-[0.25em] text-foreground">
+                                HAMZA AMEER
+                            </span>
+                            <span className="text-[11px] font-mono uppercase tracking-[0.3em] text-muted-foreground font-medium">
+                                ENERGY ENGINEER
+                            </span>
+                        </motion.div>
 
                     </motion.div>
                 </motion.div>

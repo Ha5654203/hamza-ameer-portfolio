@@ -2,7 +2,7 @@
     "nav": {
         "home": "Beranda",
         "about": "Tentang",
-        "stack": "Teknologi",
+        "stack": "Skills & Tools",
         "projects": "Proyek",
         "roadmap": "Perjalanan",
         "contact": "Kontak",
@@ -10,7 +10,7 @@
     },
     "title": {
         "about": "Tentang",
-        "stack": "Teknologi",
+        "stack": "Skills & Tools",
         "projects": "Proyek",
         "roadmap": "Perjalanan",
         "contact": "Kontak"

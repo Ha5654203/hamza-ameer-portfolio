@@ -2,17 +2,16 @@
     "nav": {
         "home": "Home",
         "about": "About",
-        "stack": "Stack",
+        "stack": "Skills & Tools",
         "projects": "Projects",
-        "roadmap": "Roadmap",
-        "contact": "Contact",
-        "community": "Community"
+        "roadmap": "Experience",
+        "contact": "Contact"
     },
     "title": {
         "about": "About",
-        "stack": "Stack",
+        "stack": "Skills & Tools",
         "projects": "Projects",
-        "roadmap": "Roadmap",
+        "roadmap": "Education & Experience",
         "contact": "Contact"
     },
     "scrollDown": "Scroll",

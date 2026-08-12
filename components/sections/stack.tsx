@@ -1,5 +1,6 @@
 "use client";
 
+import React, { useState } from "react";
 import Image from "next/image";
 import { useLanguage } from "@/providers/language-provider";
 import { BlurReveal } from "@/components/effects/blur-reveal";
@@ -9,44 +10,77 @@ import {
     HoverCardTrigger,
 } from "@/components/ui/hover-card";
 import type { StackItem } from "@/types/stack";
+import {
+    Settings,
+    Compass,
+    Cpu,
+    Sun,
+    Leaf,
+    FlaskConical,
+    Flame,
+    Atom,
+    Gauge,
+    Activity,
+    Zap,
+    Grid,
+    LucideIcon,
+} from "lucide-react";
+
+const iconMap: Record<string, LucideIcon> = {
+    SolidWorks: Settings,
+    AutoCAD: Compass,
+    MATLAB: Cpu,
+    Helioscope: Sun,
+    "Bio-digester Design": Leaf,
+    "Photo-Bioreactor Loop": FlaskConical,
+    "Biodiesel Transesterification": Flame,
+    "Hydrogen Catalysis Reactor": Atom,
+    "Commercial Energy Audit": Gauge,
+    "Load Calculation": Activity,
+    "Energy Conservation": Zap,
+    "Solar PV Grid Design": Grid,
+};
+
+function StackItemIcon({ item, size = 20 }: { item: StackItem; size?: number }) {
+    const [imgError, setImgError] = useState(false);
+    const FallbackIcon = iconMap[item.name] || Zap;
+
+    if (imgError || !item.icon) {
+        return <FallbackIcon size={size} className="text-primary opacity-80" />;
+    }
+
+    return (
+        <Image
+            src={item.icon}
+            alt={item.name}
+            width={size}
+            height={size}
+            onError={() => setImgError(true)}
+            unoptimized={item.icon.endsWith(".svg") || item.icon.startsWith("http")}
+        />
+    );
+}
 
 export default function Stack() {
     const { content, dict } = useLanguage();
 
     const categories = [
         {
-            title: dict.frontendStack,
-            items: content.stack?.frontend || [],
+            title: "CAD & 3D Simulation",
+            items: content.stack?.cad_simulation || content.stack?.frontend || [],
         },
         {
-            title: dict.backendStack,
-            items: content.stack?.backend || [],
+            title: "Bioenergy & Hydrogen Engineering",
+            items: content.stack?.bioenergy_engineering || content.stack?.backend || [],
         },
         {
-            title: dict.databaseStack,
-            items: content.stack?.database || [],
+            title: "Energy Audit & Load Management",
+            items: content.stack?.audit_management || content.stack?.database || [],
         },
-        {
-            title: dict.toolsStack,
-            items: content.stack?.tools || [],
-        },
-        {
-            title: dict.designStack,
-            items: content.stack?.design || [],
-        },
-        {
-            title: dict.devToolingStack,
-            items: content.stack?.devTooling || [],
-        },
-        {
-            title: dict.aiStack,
-            items: content.stack?.ai || [],
-        },
-    ];
+    ].filter((cat) => cat.items.length > 0);
 
     return (
         <section className="w-full bg-background text-foreground overflow-hidden relative py-16 md:py-24 lg:py-32 xl:py-40 2xl:py-36">
-
             <div className="h-full flex flex-col px-container container mx-auto">
                 <div className="flex flex-col gap-4 mb-16">
                     <BlurReveal>
@@ -76,8 +110,8 @@ export default function Stack() {
                                         <HoverCard key={item.name} openDelay={50} closeDelay={50}>
                                             <HoverCardTrigger asChild>
                                                 <div className="group flex items-center gap-3 py-2.5 px-1 shrink-0 cursor-default">
-                                                    <div className="transition-all duration-500 ease-out opacity-50 grayscale group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110">
-                                                        <Image src={item.icon} alt={item.name} width={20} height={20} unoptimized={item.icon.endsWith('.svg') || item.icon.startsWith('http')} />
+                                                    <div className="transition-all duration-500 ease-out opacity-80 grayscale-0 group-hover:opacity-100 group-hover:scale-110">
+                                                        <StackItemIcon item={item} size={20} />
                                                     </div>
                                                     <span className="text-sm tracking-wide text-muted-foreground transition-colors duration-500 ease-out group-hover:text-foreground">
                                                         {item.name}
@@ -91,9 +125,9 @@ export default function Stack() {
                                             >
                                                 <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-primary/50 to-transparent" />
                                                 <div className="absolute inset-0 bg-linear-to-tr from-foreground/5 to-transparent pointer-events-none" />
- 
-                                                <div className="relative p-3 rounded-xl bg-secondary/50 ring-1 ring-border/50 shadow-inner group-hover:scale-110 transition-transform duration-500">
-                                                    <Image src={item.icon} alt={item.name} width={36} height={36} className="drop-shadow-lg" unoptimized={item.icon.endsWith('.svg') || item.icon.startsWith('http')} />
+
+                                                <div className="relative p-3 rounded-xl bg-secondary/50 ring-1 ring-border/50 shadow-inner group-hover:scale-110 transition-transform duration-500 flex items-center justify-center">
+                                                    <StackItemIcon item={item} size={36} />
                                                 </div>
                                                 <div className="flex flex-col items-center justify-center gap-1 z-10">
                                                     <span className="text-sm font-bold tracking-[0.15em] uppercase text-foreground">
@@ -111,7 +145,6 @@ export default function Stack() {
                         </BlurReveal>
                     ))}
                 </div>
-
             </div>
         </section>
     );
