@@ -2,7 +2,7 @@
     "about": {
         "intro": "I'm an *Undergraduate Energy Engineer* specializing in **sustainable waste-to-energy systems**, biogas technology, and energy efficiency solutions.",
         "description": "Undergraduate Energy Engineer specializing in sustainable waste-to-energy systems, biogas technology, and energy efficiency solutions.",
-        "full": "Hi, I'm **Muhammad Hamza Ameer** — an Undergraduate Energy Engineer from Chashma Barrage, Mianwali, Pakistan, currently studying at **UET Peshawar** (2022–2026).\n\nI specialize in *sustainable waste-to-energy systems*, *biogas technology*, and *energy efficiency solutions*. My work focuses on converting organic waste and aluminum scrap into clean, sustainable energy resources.\n\nI have hands-on experience from my internship at **GreenWend Energy Pvt Ltd** (Jun 2024 – Sep 2024, Peshawar), where I served as an Energy Engineering Researcher.\n\nMy Final Year Project — the **Integrated Waste Valorization System** — was awarded *Best Research FYP* by the US-Pakistan Centre for Advanced Studies in Energy (USPCAS-E), UET Peshawar in 2026. The system integrates a Bio-Digester, Photo-Bio Reactor, Bio-Diesel Extraction unit, and Hydrogen Reactor to produce multi-fuel clean energy from organic and aluminum waste.\n\nI care deeply about **energy conservation**, **clean energy innovation**, and building solutions that are sustainable, efficient, and impactful at scale."
+        "full": "Hi, I'm **Muhammad Hamza Ameer** — an Undergraduate Energy Engineer from Chashma Barrage, Mianwali, Pakistan, currently studying at **UET Peshawar** (2022–2026).\n\nI specialize in *sustainable waste-to-energy systems*, *biogas technology*, and *energy efficiency solutions*. My work focuses on converting organic waste and aluminum scrap into clean, sustainable energy resources.\n\nI have hands-on experience from my internship at **GreenWend Energy Pvt Ltd** (Jun 2024 – Sep 2024, Peshawar), where I served as an Energy Engineering Researcher.\n\nMy Final Year Project — the **Integrated Waste Valorization System** — was awarded *Best Research FYP* by the US-Pakistan Centre for Advanced Studies in Energy (USPCAS-E), UET Peshawar in 2026. The system integrates a Bio-Digester, Photo-Bio Reactor, biodiesel production, and Hydrogen Reactor to produce multi-fuel clean energy from organic and aluminum waste.\n\nI care deeply about **energy conservation**, **clean energy innovation**, and building solutions that are sustainable, efficient, and impactful at scale."
     },
     "manifesto": [
         "SUSTAINABLE WASTE-TO-ENERGY",
@@ -104,7 +104,7 @@
         {
             "id": "04",
             "year": "2026",
-            "description": "Completed the **Integrated Waste Valorization System** Final Year Project, earning the *Best Research FYP* award from **USPCAS-E, UET Peshawar**. The system integrates a *Bio-Digester*, *Photo-Bio Reactor*, *Bio-Diesel Extraction*, and *Hydrogen Reactor* for clean multi-fuel energy production from waste.",
+            "description": "Completed the **Integrated Waste Valorization System** Final Year Project, earning the *Best Research FYP* award from **USPCAS-E, UET Peshawar**. The system integrates a *Bio-Digester*, *Photo-Bio Reactor*, *biodiesel production*, and *Hydrogen Reactor* for clean multi-fuel energy production from waste.",
             "stack": [
                 "Waste-to-Energy",
                 "Biogas",
