@@ -43,16 +43,16 @@
         },
         {
             "id": "3",
-            "title": "Algae Lipids Biodiesel Extractor",
-            "category": "Chemical Refining Loop",
+            "title": "Algae Lipids Biodiesel Production",
+            "category": "Biodiesel Production",
             "year": "2026",
-            "description": "Transesterification refining loop converting raw microalgae biomass lipids into clean-burning ASTM-grade biodiesel fuel.",
-            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (2).jpeg",
+            "description": "Biodiesel produced from harvested algae lipids using ordinary laboratory equipment, with separation and fuel-quality checks in the lab.",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.54 PM.jpeg",
             "stack": [
                 "Transesterification",
-                "Biodiesel Refining",
-                "Biomass Conversion",
-                "ASTM Testing"
+                "Biodiesel Production",
+                "Algae Lipids",
+                "Lab Testing"
             ]
         },
         {
@@ -61,7 +61,7 @@
             "category": "Gas Synthesis Reactor",
             "year": "2026",
             "description": "Catalytic aluminum-water gas synthesis reactor producing high-yield hydrogen gas on-demand from scrap aluminum waste. Awarded Best Research FYP by USPCAS-E, UET Peshawar.",
-            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.54 PM.jpeg",
+            "image": "/Projects Pictures/WhatsApp Image 2026-07-02 at 3.06.53 PM (2).jpeg",
             "stack": [
                 "Hydrogen Synthesis",
                 "Gas Reactor",
