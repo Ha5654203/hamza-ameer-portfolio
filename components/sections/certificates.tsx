@@ -8,57 +8,69 @@ import { Award, ExternalLink, X, ZoomIn } from "lucide-react";
 const CERTIFICATES = [
   {
     id: 1,
-    title: "Best Research FYP Award 2026",
-    issuer: "USPCAS-E, UET Peshawar",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.13.22 PM.jpeg",
+    title: "Best Research Project",
+    issuer: "USPCAS-E, UET Peshawar · 11 June 2026",
+    src: "/Certificates/named/01-best-research-project-2026.jpg",
   },
   {
     id: 2,
-    title: "GreenWend Energy Researcher Certification",
-    issuer: "GreenWend Energy Pvt Ltd",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.17.17 PM.jpeg",
+    title: "Student Member International",
+    issuer: "Association of Energy Engineers (AEE) · 22 November 2022",
+    src: "/Certificates/named/02-aee-student-member-international-2022.jpg",
   },
   {
     id: 3,
-    title: "AEE International Student Member",
-    issuer: "Association of Energy Engineers (USA)",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.17.28 PM.jpeg",
+    title: "Common Technical Mistakes in Solar Installation — Workshop Organizing",
+    issuer: "SunSaviour Pvt. Ltd · 20 September 2024",
+    src: "/Certificates/named/03-sunsaviour-solar-workshop-2024.jpg",
   },
   {
     id: 4,
-    title: "ICSET 5th International Conference",
-    issuer: "USPCAS-E Sustainable Energy Conference",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.17.40 PM.jpeg",
+    title: "ICSET-23 — Certificate of Appreciation for Organizing",
+    issuer: "USPCAS-E, UET Peshawar · 14–15 December 2023",
+    src: "/Certificates/named/04-icset-23-organizing-2023.jpg",
   },
   {
     id: 5,
-    title: "National Biogas Technologies Summit",
-    issuer: "UET Peshawar Bioenergy Forum",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.17.50 PM.jpeg",
+    title: "National Conference on Biogas Technologies — Participation",
+    issuer: "USPCAS-E, UET Peshawar · 25 April 2024",
+    src: "/Certificates/named/05-national-biogas-conference-2024.jpg",
   },
   {
     id: 6,
-    title: "Energy Efficiency & Audit Training",
-    issuer: "Energy Engineering Center",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.18.02 PM.jpeg",
+    title: "ISO 9001:2026 Foundation — Certificate of Completion",
+    issuer: "ISOhelpline · 21 December 2026",
+    src: "/Certificates/named/06-iso-9001-2026-foundation.jpg",
   },
   {
     id: 7,
-    title: "Solar PV Grid System Design Certificate",
-    issuer: "Renewable Energy Development Center",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.18.14 PM.jpeg",
+    title: "ISO 14001:2026 Foundation — Certificate of Completion",
+    issuer: "ISOhelpline · 25 December 2026",
+    src: "/Certificates/named/07-iso-14001-2026-foundation.jpg",
   },
   {
     id: 8,
-    title: "Waste Valorization Research Honor",
-    issuer: "Advanced Studies in Energy",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.18.27 PM.jpeg",
+    title: "ICSET-22 — Certificate of Participation",
+    issuer: "USPCAS-E, UET Peshawar · 5–6 December 2022",
+    src: "/Certificates/named/08-icset-22-participation-2022.jpg",
   },
   {
     id: 9,
-    title: "Academic Excellence Certificate",
-    issuer: "UET Peshawar Department of Energy",
-    src: "/Certificates/WhatsApp Image 2026-07-02 at 5.18.36 PM.jpeg",
+    title: "OEC Soft Skills Training — Certificate of Completion",
+    issuer: "Overseas Employment Corporation (OEC) · December 2026",
+    src: "/Certificates/named/09-oec-soft-skills-2026.jpg",
+  },
+  {
+    id: 10,
+    title: "Dalda Foundation Scholarships Program — Participation",
+    issuer: "Dalda Foundation Trust · 11 March 2023",
+    src: "/Certificates/named/10-dalda-foundation-2023.jpg",
+  },
+  {
+    id: 11,
+    title: "UET Interdepartmental Sports Championship — Football",
+    issuer: "Directorate of Sports, UET Peshawar · 2022/23",
+    src: "/Certificates/named/11-uet-sports-football-2022-23.jpg",
   },
 ];
 
@@ -78,13 +90,13 @@ export default function Certificates() {
               <div>
                 <h2 className="title">CERTIFICATES & HONORS</h2>
                 <p className="text-muted-foreground text-sm sm:text-base mt-2 max-w-xl">
-                  Official certifications, research honors, and conference awards in Bioenergy, Energy Auditing, and Waste Valorization.
+                  Named certificates and honors in energy research, solar, bioenergy, quality, environment, and professional development.
                 </p>
               </div>
 
               <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-muted-foreground uppercase">
                 <Award className="w-4 h-4 text-primary" />
-                <span>9 Verified Credentials</span>
+                <span>{CERTIFICATES.length} Named Credentials</span>
               </div>
             </div>
           </BlurReveal>
